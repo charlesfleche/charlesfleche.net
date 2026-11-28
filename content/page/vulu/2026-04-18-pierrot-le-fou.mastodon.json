@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Tusky",
         "website": "https://tusky.app"
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Pierrot le Fou (1965)</p>",
     "created_at": "2026-04-19T02:53:38.002Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:53.552Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "116429109198936464",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UaO:;K_48_x^tRxuW=RPi_V@oMWBj[R*Rjt7",
-            "description": null,
+            "description": "Poster of Jean-Luc Godard's Pierrot le Fou, with Jean-Paul Belmondo and Anna Karina: a man holding a rifle and a woman in a white dress lean against a wall. / Affiche de Pierrot le Fou de Jean-Luc Godard, avec Jean-Paul Belmondo et Anna Karina : un homme tenant un fusil et une femme en robe blanche, adossés à un mur.",
             "id": "116429108969123605",
             "meta": {
                 "original": {
@@ -102,17 +105,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
