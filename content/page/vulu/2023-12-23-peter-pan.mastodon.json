@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Peter Pan, de Régis Loisel<br /><a href=\"https://openlibrary.org/works/OL8685400W/Peter_Pan_Bd.1_London?edition=key%3A/books/OL12872422M\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">openlibrary.org/works/OL868540</span><span class=\"invisible\">0W/Peter_Pan_Bd.1_London?edition=key%3A/books/OL12872422M</span></a></p>",
     "created_at": "2023-12-23T18:00:52.316Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:04:05.507Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UDF4.j3VMfE4C5+uS5oyS5V[bX$3Te$*jDNG",
-            "description": "Couverture du la BD Peter Pan",
+            "description": "German cover of the comic Peter Pan, by Loisel, complete edition 2: Captain Hook, grimacing, in a red coat, holds up his hook. / Couverture allemande de la BD Peter Pan, de Loisel, intégrale 2 : le capitaine Crochet, grimaçant, en manteau rouge, lève son crochet.",
             "id": "111631035360943685",
             "meta": {
                 "focus": {
