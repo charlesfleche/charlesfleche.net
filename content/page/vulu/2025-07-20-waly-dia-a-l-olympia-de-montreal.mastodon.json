@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Vu\" class=\"mention hashtag\" rel=\"tag\">#<span>Vu</span></a> Waly Dia à L&#39;Olympia de <a href=\"https://mamot.fr/tags/Montr%C3%A9al\" class=\"mention hashtag\" rel=\"tag\">#<span>Montréal</span></a></p>",
     "created_at": "2025-07-20T18:21:22.187Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:35.805Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "114886946467772418",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "U7CYw5E20}xa4ooz4;xZ57ay={ayI=s:$%I:",
-            "description": null,
+            "description": "Portrait of the comedian Waly Dia, eyes closed, his face and neck covered with handwritten text, on a brown background. / Portrait de l'humoriste Waly Dia, les yeux fermés, le visage et le cou couverts de texte manuscrit, sur un fond brun.",
             "id": "114886944106376815",
             "meta": {
                 "original": {
@@ -102,15 +105,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
