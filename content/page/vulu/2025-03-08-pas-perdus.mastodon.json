@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Th%C3%A9%C3%A2tre\" class=\"mention hashtag\" rel=\"tag\">#<span>Théâtre</span></a> Pas perdus</p>",
     "created_at": "2025-03-08T17:04:25.685Z",
-    "edited_at": "2025-03-10T00:06:07.529Z",
+    "edited_at": "2026-11-28T20:07:30.882Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "114127894327070383",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "U9B3.[?d}^NL-WE+v#NF?w%h~Ax[+u9tMyNa",
-            "description": "",
+            "description": "Poster of the play Pas perdus, scenic documentaries by Anaïs Barbeau-Lavalette and Émile Proulx-Cloutier at the Théâtre du Nouveau Monde: a woman in a cap sits on a chair, in profile. / Affiche de la pièce Pas perdus, documentaires scéniques d'Anaïs Barbeau-Lavalette et Émile Proulx-Cloutier au Théâtre du Nouveau Monde : une femme en bonnet assise sur une chaise, de profil.",
             "id": "114127892965705758",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
