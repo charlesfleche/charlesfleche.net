@@ -73,16 +73,16 @@ REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 VULU_DIR = REPO_ROOT / "content" / "page" / "2026-11-28-vulu"
 
 # The hashtag of each type, posted as is, and its section name on the page,
-# in the order of the page. Hashtags have no accent: Mastodon makes #Serie
+# in French as the page, in the order of the page. Hashtags have no accent: Mastodon makes #Serie
 # and #Série the same hashtag, and #Serie is the one the author always wrote
 TYPES = {
     "Film": "Films",
-    "Serie": "Series",
-    "Livre": "Books",
-    "BD": "Comics",
-    "Joué": "Games",
-    "Théâtre": "Plays",
-    "Vu": "Shows",
+    "Serie": "Séries",
+    "Livre": "Livres",
+    "BD": "BD",
+    "Joué": "Jeux",
+    "Théâtre": "Théâtre",
+    "Vu": "Spectacles",
 }
 LANGUAGES = ("en", "fr")
 IMAGE_SUFFIXES = (".jpg", ".jpeg", ".png")
@@ -98,7 +98,7 @@ ENTRY_KEYS = {
     "alt": False,
 }
 # The files of the VuLu page that are not VuLus
-PAGE_FILES = ("en.md",)
+PAGE_FILES = ("fr.md",)
 
 _STEM_RE = re.compile(r"(?P<date>\d{4}-\d{2}-\d{2})-[a-z0-9]+(-[a-z0-9]+)*")
 _TOKEN_RE = re.compile(r"[A-Za-z0-9._-]+")

@@ -77,7 +77,7 @@ A line holding only `[[gallery]]` is replaced, before parsing, by a bullet list 
 
 ### The `VuluProcessor` Markdown preprocessor
 
-A line holding only `[[vulu]]` (in `content/page/2026-11-28-vulu/en.md`) is replaced by the VuLus of the `.md` file's directory, loaded by `bin/vulu.py`'s `load_entries`: a `#` heading per year, most recent first, then a `##` heading per type (in the order of `vulu.TYPES`, which names them), then a bullet list of their images, most recent first. A VuLu is `<YYYY-MM-DD>-<name>.yml` (`type`, `title`, `language`, optionally `year`, `author`, `comment`, `alt`) and its `.jpg`/`.jpeg`/`.png`; `<stem>.mastodon.json` marks it as posted. Any other file in the directory, an unknown key or a wrong type fails the build. The alt and caption (`Title, Author (year)`) go to `MediaProcessor` through `md.media_descriptions`, by image name, never through Markdown, which does not escape them.
+A line holding only `[[vulu]]` (in `content/page/2026-11-28-vulu/fr.md`, a French page) is replaced by the VuLus of the `.md` file's directory, loaded by `bin/vulu.py`'s `load_entries`: a `#` heading per year, most recent first, then a `##` heading per type (in the order of `vulu.TYPES`, which names them), then a bullet list of their images, most recent first. A VuLu is `<YYYY-MM-DD>-<name>.yml` (`type`, `title`, `language`, optionally `year`, `author`, `comment`, `alt`) and its `.jpg`/`.jpeg`/`.png`; `<stem>.mastodon.json` marks it as posted. Any other file in the directory, an unknown key or a wrong type fails the build. The alt and caption (`Title, Author (year)`) go to `MediaProcessor` through `md.media_descriptions`, by image name, never through Markdown, which does not escape them.
 
 ### The `MediaProcessor` Markdown extension
 
