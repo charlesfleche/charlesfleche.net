@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Le Nom des Gens (2010)</p>",
     "created_at": "2026-04-12T13:32:57.941Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:52.846Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "116391986983090028",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UYC+hpozJEt6YRWXRpoIv^a}jroIEYa$t1kB",
-            "description": null,
+            "description": "Poster of Le Nom des Gens: a couple kissing on a park bench on green grass, between a young woman and a man under a rain cloud, on a blue background. / Affiche du Nom des Gens : un couple qui s'embrasse sur un banc, sur une pelouse verte, entre une jeune femme et un homme sous un nuage de pluie, sur fond bleu.",
             "id": "116391986768239017",
             "meta": {
                 "original": {
@@ -102,17 +105,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 1,
     "sensitive": false,
