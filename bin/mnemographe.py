@@ -48,7 +48,7 @@ header of the edited file explains its format.
 post NETWORK posts the tagged photo with the oldest file name not posted to
 NETWORK yet, skipping untagged ones, then commits and pushes
 <stem>.<network>.json, the API responses, which marks it as posted, and
-notifies the post URL. Without a tagged photo left, it notifies a warning.
+notifies the post URL, with the photo. Without a tagged photo left, it notifies a warning.
 --dry-run only prints what it would post: no git, no network, no token.
 
 Right before the call that makes a post public, post writes
@@ -691,7 +691,7 @@ def post(config: Config, network: str, dry_run: bool) -> None:
     git("push")
     url = destination.post_url(payload)
     print(f"  posted: {url}")
-    notify(f"{image.name} posted to {network}", url, "mnemographe,outbox_tray")
+    notify(f"{image.name} posted to {network}", url, "mnemographe,outbox_tray", click=url, image=small_copy(image))
 
 
 def cmd_post(args: argparse.Namespace, config: Config) -> None:
@@ -714,9 +714,13 @@ class InboxError(MnemographeError):
     """INBOX holds files that ingest refuses: nothing was moved."""
 
 
-def notify(title: str, message: str, tags: str) -> None:
+def notify(title: str, message: str, tags: str, click: str = "", image: pathlib.Path | None = None) -> None:
+    """Notifies through ntfy-publish: a tap opens click, if any; image is attached, and shown in the notification."""
     # --option=value: a value starting with a dash is not read as an option
-    run(["ntfy-publish", f"--tags={tags}", f"--title={title}", f"--message={message}"], check=True)
+    options = [f"--click={click}"] if click else []
+    if image:
+        options.append(f"--file={image}")
+    run(["ntfy-publish", f"--tags={tags}", f"--title={title}", f"--message={message}", *options], check=True)
 
 
 def git(*args: str) -> None:
