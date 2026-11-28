@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Le Guignolo (1980)</p>",
     "created_at": "2026-04-03T23:14:54.471Z",
-    "edited_at": "2026-04-03T23:15:57.252Z",
+    "edited_at": "2026-11-28T20:07:49.503Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "116343314479179166",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UiOpJfMytQ-;kWt7t7t7.Tj?t7aeIAniWVNG",
-            "description": "",
+            "description": "Poster of Le Guignolo: Jean-Paul Belmondo, in a top hat, vest and polka dot shorts, hangs from a helicopter above Venice and its Grand Canal. / Affiche du Guignolo : Jean-Paul Belmondo, en haut-de-forme, gilet et caleçon à pois, suspendu à un hélicoptère au-dessus de Venise et de son Grand Canal.",
             "id": "116343313442480986",
             "meta": {
                 "focus": {
@@ -106,17 +109,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
