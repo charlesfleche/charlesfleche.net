@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/vu\" class=\"mention hashtag\" rel=\"tag\">#<span>vu</span></a> Dungeons &amp; Dragons: Honor Among Thieves<br /><a href=\"https://www.themoviedb.org/movie/493529-dungeons-dragons-honor-among-thieves\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">themoviedb.org/movie/493529-du</span><span class=\"invisible\">ngeons-dragons-honor-among-thieves</span></a></p>",
     "created_at": "2023-12-23T17:40:53.462Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:03:53.045Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UEC?S~Rj0Lofp^nhVYtQ4Uaeoyt79aRjt7R*",
-            "description": "Affiche du film Dungeon & Dragons: Honor Among Thieves",
+            "description": "Poster of Dungeons & Dragons: Honor Among Thieves: the heroes, among them a bard with a lute, look down at the camera from a circle, around a stained glass window. / Affiche de Donjons et Dragons : L'Honneur des voleurs : les héros, dont un barde avec un luth, regardent vers le bas en cercle, autour d'un vitrail.",
             "id": "111630920382589213",
             "meta": {
                 "focus": {
