@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Les quatre accords toltèques</p><p>Spoiler: la quatrième de couverture suffie, la prose est particulièrement mauvaise</p><p><a href=\"https://openlibrary.org/works/OL23018186W/Les_quatre_accords_tolt%C3%A8ques?edition=key%3A/books/OL30903631M\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">openlibrary.org/works/OL230181</span><span class=\"invisible\">86W/Les_quatre_accords_tolt%C3%A8ques?edition=key%3A/books/OL30903631M</span></a></p>",
     "created_at": "2023-12-23T17:58:03.408Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:04:02.228Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UyQbkHWByDjb.mt7jaayR6V@RPj?R+ozt7ay",
-            "description": "Couverture du livre Les quatre accords toltèques",
+            "description": "Cover of Les quatre accords toltèques, by Don Miguel Ruiz, Jouvence: the colorful title above four painted flowers, and a red band with a photo of the author. / Couverture des Quatre accords toltèques, de Don Miguel Ruiz, Jouvence : le titre coloré au-dessus de quatre fleurs peintes, et un bandeau rouge avec une photo de l'auteur.",
             "id": "111631021542167295",
             "meta": {
                 "focus": {
