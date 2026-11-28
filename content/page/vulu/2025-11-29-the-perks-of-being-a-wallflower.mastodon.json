@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Fedilab",
         "website": "https://fedilab.app"
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> The Perks of Being a Wallflower</p>",
     "created_at": "2025-11-30T03:10:36.099Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:43.385Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 2,
+    "filtered": [],
     "id": "115636452464937016",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UQH3JLkC4at3ydV[j0kBVPa$X4o2R~WCj0WU",
-            "description": null,
+            "description": "Poster of The Perks of Being a Wallflower: three teenagers, a young woman leaning on a young man's shoulder, in front of a bright green brick wall. / Affiche du Monde de Charlie (The Perks of Being a Wallflower) : trois adolescents, une jeune femme appuyée sur l'épaule d'un jeune homme, devant un mur de briques vert vif.",
             "id": "115636452437230908",
             "meta": {
                 "original": {
@@ -102,15 +105,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 1,
     "replies_count": 0,
     "sensitive": false,
