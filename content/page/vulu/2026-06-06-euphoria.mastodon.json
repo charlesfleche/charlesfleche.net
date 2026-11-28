@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Serie\" class=\"mention hashtag\" rel=\"tag\">#<span>Serie</span></a> Euphoria</p>",
     "created_at": "2026-06-06T16:20:14.172Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:54.943Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "116704071789516754",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UD6HpG-@kZSjtUtTohoMI=NboJw^adaejca#",
-            "description": "",
+            "description": "Poster of the series Euphoria: the face of a young woman, a glittering tear on her cheek, in purple and blue light. / Affiche de la série Euphoria : le visage d'une jeune femme, une larme pailletée sur la joue, dans une lumière violette et bleue.",
             "id": "116704070175563725",
             "meta": {
                 "focus": {
@@ -106,17 +109,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
