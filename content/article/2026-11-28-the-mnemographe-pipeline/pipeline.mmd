@@ -1,0 +1,21 @@
+flowchart TB
+  minbox["Phone<br>minbox/"]
+  subgraph ws["ws, the workstation"]
+    direction LR
+    ingest["ingest"] --> autotag["autotag<br>Claude"]
+    tag["tag editor<br>by hand"]
+  end
+  mirror["Phone<br>Mnémographe/"]
+  site["charlesfleche.net"]
+  github[("GitHub<br>blog repository")]
+  subgraph pi["pi, the Raspberry Pi"]
+    post["post timers"]
+  end
+  mastodon(("Mastodon"))
+  instagram(("Instagram"))
+  minbox -- Syncthing --> ws
+  ws -- rsync --> mirror
+  ws -- publish.sh --> site
+  ws -- push --> github
+  github <-- pull, push --> pi
+  pi --> mastodon & instagram
