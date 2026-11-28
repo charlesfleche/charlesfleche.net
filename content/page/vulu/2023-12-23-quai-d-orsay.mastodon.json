@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Quai d&#39;Orsay, de Christophe Blain et Abel Lanzac<br /><a href=\"https://fr.wikipedia.org/wiki/Quai_d%27Orsay_(bande_dessin%C3%A9e)\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">fr.wikipedia.org/wiki/Quai_d%2</span><span class=\"invisible\">7Orsay_(bande_dessin%C3%A9e)</span></a></p>",
     "created_at": "2023-12-23T18:44:24.584Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:04:06.301Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "U?N0@?oL?Ha|_Na|kCf6adayIUfkxtj[WVj[",
-            "description": "Couverture de la BD Quai d'Orsay",
+            "description": "Cover of the comic Quai d'Orsay, chroniques diplomatiques, by Lanzac and Blain, Dargaud: a headless man in a suit leans on a desk over an open book. / Couverture de la BD Quai d'Orsay, chroniques diplomatiques, de Lanzac et Blain, Dargaud : un homme sans tête en costume, appuyé sur un bureau au-dessus d'un livre ouvert.",
             "id": "111631206708426142",
             "meta": {
                 "focus": {
