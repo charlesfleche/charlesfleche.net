@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Carbone et Silicium, de Mathieu Bablet<br /><a href=\"https://fr.wikipedia.org/wiki/Carbone_et_Silicium\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">fr.wikipedia.org/wiki/Carbone_</span><span class=\"invisible\">et_Silicium</span></a></p>",
     "created_at": "2023-12-23T18:15:19.662Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:03:47.343Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UmIqlTNH?ZM|0Mt6IWxaIpoeM|j@R+ayt6ay",
-            "description": "Couverture de le BD Carbone et Silicium",
+            "description": "Cover of the comic Carbone et Silicium, by Mathieu Bablet: a robot with a human-like body and branching wires on its head. / Couverture de la BD Carbone et Silicium, de Mathieu Bablet : un robot au corps presque humain, des câbles en branches sur la tête.",
             "id": "111631091641767287",
             "meta": {
                 "focus": {
