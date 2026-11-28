@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Livre\" class=\"mention hashtag\" rel=\"tag\">#<span>Livre</span></a> Bienvenue Alyson, J. D. Kurtness</p>",
     "created_at": "2025-09-04T05:00:00.610Z",
-    "edited_at": "2025-09-04T05:03:17.796Z",
+    "edited_at": "2026-11-28T20:07:36.470Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "115144261671887231",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "U4J#vZ-B4W,@wNj[t6f64qay?Yoe-SjsM}f8",
-            "description": "",
+            "description": "Cover of Bienvenue, Alyson, by J. D. Kurtness, published by Hannenorak in the Solstice collection: a yellow circle crossed by red roots, on a dark red background. / Couverture de Bienvenue, Alyson, de J. D. Kurtness, aux éditions Hannenorak, collection Solstice : un cercle jaune traversé de racines rouges, sur un fond rouge sombre.",
             "id": "115144259968295655",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
