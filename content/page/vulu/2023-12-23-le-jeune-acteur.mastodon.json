@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Le jeune acteur, de Riad Sattouf<br /><a href=\"https://openlibrary.org/works/OL26428553W/Le_jeune_acteur_-_tome_1_Aventures_de_Vincent_Lacoste_au_cin%C3%A9ma?edition=key%3A/books/OL35700233M\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">openlibrary.org/works/OL264285</span><span class=\"invisible\">53W/Le_jeune_acteur_-_tome_1_Aventures_de_Vincent_Lacoste_au_cin%C3%A9ma?edition=key%3A/books/OL35700233M</span></a></p>",
     "created_at": "2023-12-23T18:26:42.667Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:04:00.801Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UIBXG?R+4njE8wsl%MWXQRo#Riog.SM|WZjY",
-            "description": "Couverture de la BD Le Jeune Acteur",
+            "description": "Cover of the comic Le jeune acteur 1, by Riad Sattouf, the adventures of Vincent Lacoste in cinema: a teenager in yellow on a film set, among the crew. / Couverture de la BD Le jeune acteur 1, de Riad Sattouf, aventures de Vincent Lacoste au cinéma : un adolescent en jaune sur un plateau de tournage, parmi l'équipe.",
             "id": "111631136484482622",
             "meta": {
                 "focus": {
