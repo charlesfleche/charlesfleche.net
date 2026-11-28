@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Toy Story 5</p>",
     "created_at": "2026-10-03T18:28:19.994Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:56.583Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "117378390425199343",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "URGR-xskMHof^GW-E,bFvzX7OEaeGdf+vxae",
-            "description": "",
+            "description": "French poster of Toy Story 5, Histoire de jouets 5: Woody, Jessie, Buzz and the toys behind a frog-shaped tablet that says \"Salut ! Prêt à jouer ?\" / Affiche française d'Histoire de jouets 5 : Woody, Jessie, Buzz et les jouets derrière une tablette en forme de grenouille qui dit « Salut ! Prêt à jouer ? »",
             "id": "117378389629333101",
             "meta": {
                 "focus": {
@@ -106,17 +109,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
