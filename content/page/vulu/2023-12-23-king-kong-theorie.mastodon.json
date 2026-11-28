@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> King Kong Théorie, de Virginie Despentes<br /><a href=\"https://fr.wikipedia.org/wiki/King_Kong_Th%C3%A9orie\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">fr.wikipedia.org/wiki/King_Kon</span><span class=\"invisible\">g_Th%C3%A9orie</span></a></p>",
     "created_at": "2023-12-23T18:05:35.999Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:03:57.006Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "U=M@TFj[_Nax%2j@Rja#xufkRjaxa#fkaxjZ",
-            "description": "Couverture du livre King Kong Théorie",
+            "description": "Cover of King Kong Théorie, by Virginie Despentes, Grasset: a blonde woman in a red dress in the hand of King Kong, on a skyscraper among planes. / Couverture de King Kong Théorie, de Virginie Despentes, Grasset : une femme blonde en robe rouge dans la main de King Kong, sur un gratte-ciel entre des avions.",
             "id": "111631054270725673",
             "meta": {
                 "focus": {
