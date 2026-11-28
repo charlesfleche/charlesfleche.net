@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Bolero,de Wyatt Kennedy et Luana Vecchio<br /><a href=\"https://imagecomics.com/comics/releases/bolero-tp\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">imagecomics.com/comics/release</span><span class=\"invisible\">s/bolero-tp</span></a></p>",
     "created_at": "2023-12-23T18:35:46.182Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:03:43.101Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UcE_,jz=R4tlVYofg3V@1YKikEVsxuRjWBoz",
-            "description": "Couverture de la BD Bolero",
+            "description": "Cover of the comic Bolero, by Wyatt Kennedy and Luana Vecchio: a woman with long dark hair, her eyes hidden by a band of pink figures, in space. / Couverture de la BD Bolero, de Wyatt Kennedy et Luana Vecchio : une femme aux longs cheveux sombres, les yeux cachés par une bande de silhouettes roses, dans l'espace.",
             "id": "111631172814421056",
             "meta": {
                 "focus": {
