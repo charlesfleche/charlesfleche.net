@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Vampire humaniste cherche suicidaire consentant</p>",
     "created_at": "2025-09-04T04:50:12.705Z",
-    "edited_at": "2025-09-04T05:04:06.167Z",
+    "edited_at": "2026-11-28T20:07:39.830Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "115144223142969200",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UF9Y_P,[xaEL}u$ks:I:R*WVsooL9@S1WCxH",
-            "description": "",
+            "description": "Poster of Vampire humaniste cherche suicidaire consentant: a pale young woman with black hair drinks through a straw, in the dark, next to the pink title. / Affiche de Vampire humaniste cherche suicidaire consentant : une jeune femme pâle aux cheveux noirs boit avec une paille, dans l'ombre, à côté du titre rose.",
             "id": "115144217540697254",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
