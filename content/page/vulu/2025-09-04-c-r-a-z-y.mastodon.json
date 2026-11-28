@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> C.R.A.Z.Y.</p>",
     "created_at": "2025-09-04T04:46:23.233Z",
-    "edited_at": "2025-09-04T05:04:23.840Z",
+    "edited_at": "2026-11-28T20:07:37.163Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "115144208104301113",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UYLC2?$|rXa$~7oesUaf]|S4OFjY-ik8R-oM",
-            "description": "",
+            "description": "Poster of C.R.A.Z.Y., a film by Jean-Marc Vallée: five brothers in 1970s clothes stand in a row, under the faces of their parents, on a yellow and red background. Winner of 10 Genie Awards. / Affiche de C.R.A.Z.Y., un film de Jean-Marc Vallée : cinq frères en vêtements des années 1970 alignés, sous les visages de leurs parents, sur fond jaune et rouge. Lauréat de 10 prix Génie.",
             "id": "115144204240460709",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
