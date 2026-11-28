@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Je vous écris du front de la somme, de François Ruffin<br /><a href=\"http://www.editionslesliensquiliberent.fr/livre-Je_vous_%C3%A9cris_du_front_de_la_Somme-701-1-1-0-1.html\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">http://www.</span><span class=\"ellipsis\">editionslesliensquiliberent.fr</span><span class=\"invisible\">/livre-Je_vous_%C3%A9cris_du_front_de_la_Somme-701-1-1-0-1.html</span></a></p>",
     "created_at": "2023-12-23T18:13:05.944Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:03:55.475Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UVNPbY3VF_C6=es:S#kC5Qju$QWUzpR*JRRj",
-            "description": "Couverture du livre Je vous écris du front de la Somme",
+            "description": "Cover of Je vous écris du front de la Somme, by François Ruffin, Les liens qui libèrent: half of his face in black and white, next to the title on red, and a quote. / Couverture de Je vous écris du front de la Somme, de François Ruffin, Les liens qui libèrent : la moitié de son visage en noir et blanc, à côté du titre sur fond rouge, et une citation.",
             "id": "111631082086685020",
             "meta": {
                 "focus": {
