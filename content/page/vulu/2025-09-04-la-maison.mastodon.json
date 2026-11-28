@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Livre\" class=\"mention hashtag\" rel=\"tag\">#<span>Livre</span></a> La Maison, Emma Becker</p>",
     "created_at": "2025-09-04T04:58:25.744Z",
-    "edited_at": "2025-09-04T05:03:36.168Z",
+    "edited_at": "2026-11-28T20:07:39.153Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "115144255454775879",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UTQcFpxu~pxtkCf*t7oLxtj[M|WBr?a|t6j[",
-            "description": "",
+            "description": "Cover of La Maison, by Emma Becker, J'ai lu: the black letters of the title, between two red legs in stockings and high heels hanging from straps, on a cream background. / Couverture de La Maison, d'Emma Becker, J'ai lu : les lettres noires du titre, entre deux jambes rouges en bas et talons hauts suspendues à des jarretelles, sur fond crème.",
             "id": "115144254155420846",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
