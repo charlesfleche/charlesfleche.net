@@ -88,6 +88,11 @@ for fp in args.paths:
     article_data["datetime"] = (
         datetime.fromisoformat(article_data["date"]).isoformat() + "Z"
     )
+    # Updated: header, after a change that feed readers must download again:
+    # most of them keep an entry as is until its updated date changes
+    article_data["updated_datetime"] = (
+        datetime.fromisoformat(article_data.get("updated", article_data["date"])).isoformat() + "Z"
+    )
 
     all_articles_data["by_slug"][article_data["slug"]] = article_data
 
