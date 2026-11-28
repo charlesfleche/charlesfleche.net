@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Tusky",
         "website": "https://tusky.app"
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Jojo Rabbit</p>",
     "created_at": "2026-11-21T03:56:50.497Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:57.914Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "117652416790337536",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UOGja6s:+IxG{}R*R*ofz;V[ofn*,@buS2Na",
-            "description": null,
+            "description": "Poster of Jojo Rabbit: a boy in a Hitler Youth uniform, surrounded by the cast, among them a mustached Hitler, on a red background. / Affiche de Jojo Rabbit : un garçon en uniforme des Jeunesses hitlériennes, entouré des acteurs, dont un Hitler moustachu, sur fond rouge.",
             "id": "117652416519088074",
             "meta": {
                 "original": {
@@ -102,17 +105,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
