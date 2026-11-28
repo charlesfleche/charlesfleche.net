@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Tusky",
         "website": "https://tusky.app"
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Serie\" class=\"mention hashtag\" rel=\"tag\">#<span>Serie</span></a> The Boys</p>",
     "created_at": "2026-05-21T04:06:55.136Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:54.233Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "116610591302415203",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UIA^L5tR0LV@^+tRI;V@NbkDxuoJI=ayxFa#",
-            "description": null,
+            "description": "Poster of the series finale of The Boys: Homelander hovers in the sky above the burning White House, as a man in a coat walks across its lawn. / Affiche de la fin de la série The Boys : le Protecteur flotte dans le ciel au-dessus de la Maison-Blanche en feu, tandis qu'un homme en manteau traverse sa pelouse.",
             "id": "116610591211033675",
             "meta": {
                 "original": {
@@ -102,17 +105,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
