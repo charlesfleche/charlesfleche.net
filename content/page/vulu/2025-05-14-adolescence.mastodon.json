@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Serie\" class=\"mention hashtag\" rel=\"tag\">#<span>Serie</span></a> Adolescence</p>",
     "created_at": "2025-05-15T03:11:34.033Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:32.314Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "114509656492090782",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UKC~;npIM|tR4TIVozM{%gR*RjozNGxtozof",
-            "description": "",
+            "description": "Poster of the series Adolescence: a boy in a gray sweater looks down, next to the blurred profile of a man in the foreground. / Affiche de la série Adolescence : un garçon en pull gris baisse les yeux, à côté du profil flou d'un homme au premier plan.",
             "id": "114509654733650923",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 1,
     "replies_count": 0,
     "sensitive": false,
