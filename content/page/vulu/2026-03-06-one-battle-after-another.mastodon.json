@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/vulu\" class=\"mention hashtag\" rel=\"tag\">#<span>vulu</span></a> <a href=\"https://mamot.fr/tags/film\" class=\"mention hashtag\" rel=\"tag\">#<span>film</span></a> One Battle After Another (2025)</p>",
     "created_at": "2026-03-06T22:29:37.834Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:44.058Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "116184591750473257",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UQG@JQ-UD*E30zxFXSNbWYNHaxxZM|NHs:s.",
-            "description": "",
+            "description": "Poster of One Battle After Another: the face of a bearded man, and a woman with a gun leaping across it, on an orange background. / Affiche d'Une bataille après l'autre (One Battle After Another) : le visage d'un homme barbu, et une femme armée qui bondit devant lui, sur fond orange.",
             "id": "116184590954036694",
             "meta": {
                 "focus": {
@@ -106,17 +109,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
