@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> The Martian (2015)</p>",
     "created_at": "2026-03-18T03:08:00.864Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:46.729Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "116247971814655027",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UBE2qP9GKj-:?aWBIpxu0~%1rXM|xat7jFWB",
-            "description": "",
+            "description": "Poster of The Martian: Matt Damon's face in a space helmet, its visor reflecting a red Martian landscape. / Affiche de Seul sur Mars (The Martian) : le visage de Matt Damon dans un casque spatial, dont la visière reflète un paysage martien rouge.",
             "id": "116247918393945139",
             "meta": {
                 "focus": {
@@ -106,17 +109,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
