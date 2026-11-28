@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/vu\" class=\"mention hashtag\" rel=\"tag\">#<span>vu</span></a> La Grande Vadrouille<br /><a href=\"https://www.themoviedb.org/movie/8290-la-grande-vadrouille\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">themoviedb.org/movie/8290-la-g</span><span class=\"invisible\">rande-vadrouille</span></a></p>",
     "created_at": "2023-12-23T17:25:33.518Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:03:58.480Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UpPGKoWB_Nof-pt7NGM{-;V[NFxuMxWBofog",
-            "description": "Affiche du film La Grande Vadrouille",
+            "description": "English poster of La Grande Vadrouille, Don't Look Now... We're Being Shot At!: Bourvil, in a German uniform, carries Louis de Funès on his shoulders, under a small plane. / Affiche anglaise de La Grande Vadrouille, Don't Look Now... We're Being Shot At! : Bourvil, en uniforme allemand, porte Louis de Funès sur ses épaules, sous un petit avion.",
             "id": "111630896725270345",
             "meta": {
                 "focus": {
