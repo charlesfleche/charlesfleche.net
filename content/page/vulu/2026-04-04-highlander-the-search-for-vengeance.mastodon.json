@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Tusky",
         "website": "https://tusky.app"
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Highlander : the Search for Vengeance 2007)</p>",
     "created_at": "2026-04-05T02:02:12.985Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:50.850Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "116349634673589899",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UJFOS{}#bwIa.6?Es7NfMeR;R+M{xIIUbxRQ",
-            "description": null,
+            "description": "Poster of the animated film Highlander: The Search for Vengeance: a blond warrior with a sword and a dark-haired swordsman in a coat, half ancient, half futuristic. / Affiche du film d'animation Highlander: The Search for Vengeance : un guerrier blond à l'épée et un sabreur brun en manteau, mi-antique, mi-futuriste.",
             "id": "116349633784371071",
             "meta": {
                 "original": {
@@ -102,17 +105,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
