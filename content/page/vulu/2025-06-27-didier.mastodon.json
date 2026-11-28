@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Fedilab",
         "website": "https://fedilab.app"
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Didier</p>",
     "created_at": "2025-06-28T02:58:27.654Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:34.426Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 2,
+    "filtered": [],
     "id": "114758746613599885",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UQE{eJ.A9w9G9%tTxuROo}NH%1%1$dM{S4xu",
-            "description": null,
+            "description": "Poster of Didier, a film by Alain Chabat: Chabat, as a dog turned into a man, lies in a basket, and Jean-Pierre Bacri stands behind him. \"Ce qu'il y a de meilleur en l'homme, c'est le chien.\" / Affiche de Didier, un film d'Alain Chabat : Chabat, en chien devenu homme, couché dans un panier, et Jean-Pierre Bacri debout derrière lui. « Ce qu'il y a de meilleur en l'homme, c'est le chien. »",
             "id": "114758746592568811",
             "meta": {
                 "original": {
@@ -102,15 +105,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
