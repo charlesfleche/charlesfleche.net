@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Guava Island (2019)</p>",
     "created_at": "2026-07-10T16:11:27.625Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:55.614Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "116896555835365661",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UpJk+Wae?aog$%jZWVfl~8oLM{jZjubIkBjE",
-            "description": null,
+            "description": "Poster of Guava Island, a Childish Gambino film with Donald Glover, Rihanna, Nonso Anozie and Letitia Wright: a painting of a masked carnival figure in blue. / Affiche de Guava Island, un film de Childish Gambino avec Donald Glover, Rihanna, Nonso Anozie et Letitia Wright : la peinture d'un personnage de carnaval masqué, en bleu.",
             "id": "116896554573401716",
             "meta": {
                 "original": {
@@ -102,17 +105,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
