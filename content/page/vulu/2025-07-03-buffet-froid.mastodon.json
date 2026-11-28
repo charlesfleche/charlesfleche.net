@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Fedilab",
         "website": "https://fedilab.app"
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Buffet Froid</p><p>C&#39;était... Étrange ! Je ne pense pas avoir compris où le film voulait en venir.</p>",
     "created_at": "2025-07-04T02:44:50.669Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:35.092Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "114792666934104864",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "U89%M9NF8xoLR6oItPbIIxV@.8of.SWUDOn%",
-            "description": null,
+            "description": "Poster of Buffet Froid: two men in coats sit back to back on red seats, in an empty metro station under white neon lights. / Affiche de Buffet Froid : deux hommes en manteau assis dos à dos sur des sièges rouges, dans une station de métro vide sous des néons blancs.",
             "id": "114792666919398074",
             "meta": {
                 "original": {
@@ -102,15 +105,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
