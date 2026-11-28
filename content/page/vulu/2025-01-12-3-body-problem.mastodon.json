@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Tusky",
         "website": "https://tusky.app"
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Serie\" class=\"mention hashtag\" rel=\"tag\">#<span>Serie</span></a> 3 body problem</p><p>Une histoire et des personnages intéressants, de la science et de l&#39;espionnage d&#39;une autre façon, et le rôle du chef du <a href=\"https://mamot.fr/tags/MI6\" class=\"mention hashtag\" rel=\"tag\">#<span>MI6</span></a> est particulièrement bon.</p>",
     "created_at": "2025-01-12T23:37:57.568Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:29.563Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "113818014683472384",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UFEn;D9w58o}58xZsoRk0hRj%0WU?FNdo0Rk",
-            "description": null,
+            "description": "Poster of the Netflix series 3 Body Problem: a close-up of an eye, with a glowing countdown, 03:21:24, in its iris. From the creators of Game of Thrones. / Affiche de la série Netflix 3 Body Problem : un œil en gros plan, avec un compte à rebours lumineux, 03:21:24, dans l'iris. Par les créateurs de Game of Thrones.",
             "id": "113818006503356982",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 1,
     "sensitive": false,
