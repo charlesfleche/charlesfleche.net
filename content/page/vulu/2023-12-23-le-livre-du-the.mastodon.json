@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Le Livre du Thé, de Okakura Kakuzō<br /><a href=\"https://fr.wikipedia.org/wiki/Le_Livre_du_th%C3%A9\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">fr.wikipedia.org/wiki/Le_Livre</span><span class=\"invisible\">_du_th%C3%A9</span></a></p>",
     "created_at": "2023-12-23T18:25:25.166Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:04:01.534Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "U8S?DVt7~qt7IUayxuj[xuayD%ofWBayRjj[",
-            "description": "Couverture du livre The Livre du Thé",
+            "description": "Title page of The Book of Tea, by Okakura Kakuzo, New York, Duffield & Company, 1906, with a small ornament. / Page de titre de The Book of Tea, d'Okakura Kakuzo, New York, Duffield & Company, 1906, avec un petit ornement.",
             "id": "111631131618149053",
             "meta": {
                 "focus": {
