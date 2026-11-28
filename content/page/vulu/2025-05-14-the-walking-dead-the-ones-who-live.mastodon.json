@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Serie\" class=\"mention hashtag\" rel=\"tag\">#<span>Serie</span></a> The Walking Dead: The Ones Who Live</p>",
     "created_at": "2025-05-15T03:13:18.620Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:33.761Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "114509663346295624",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UZKIRQoe0js,4@R+XkSg?CoeEOs,NIIrS3xY",
-            "description": "",
+            "description": "Poster of The Walking Dead: The Ones Who Live: Michonne, holding a katana, and Rick Grimes behind her, in front of flames and a burning city. / Affiche de The Walking Dead: The Ones Who Live : Michonne, un katana à la main, et Rick Grimes derrière elle, devant des flammes et une ville en feu.",
             "id": "114509661941415897",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
