@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> California Dreamin&#39;, de Pénélope Bagieu<br /><a href=\"https://openlibrary.org/works/OL20052543W/California_dreamin%27?edition=key%3A/books/OL27232563M\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">openlibrary.org/works/OL200525</span><span class=\"invisible\">43W/California_dreamin%27?edition=key%3A/books/OL27232563M</span></a></p>",
     "created_at": "2023-12-23T18:29:19.847Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:03:45.605Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UMI;x8i_0fNH_LWCoNaK55R+-;oLoejFX8Sh",
-            "description": "Couverture de la BD California Dreamin'",
+            "description": "Cover of the comic California Dreamin', by Pénélope Bagieu, Cass Elliot before The Mamas & The Papas: a young woman in a red coat with a suitcase, in a New York street. / Couverture de la BD California Dreamin', de Pénélope Bagieu, Cass Elliot avant The Mamas & The Papas : une jeune femme en manteau rouge avec une valise, dans une rue de New York.",
             "id": "111631146542603313",
             "meta": {
                 "focus": {
