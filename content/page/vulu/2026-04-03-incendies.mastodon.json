@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Incendies (2010)</p>",
     "created_at": "2026-04-03T23:07:09.066Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:48.743Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "116343283978447781",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UnJ3t]$6JQw{1bo1W;Wo$jWpsAN]SMwxo1a|",
-            "description": "",
+            "description": "Poster of Incendies: the profile of a woman with long dark hair, in red, above a burning bus whose black smoke rises. / Affiche d'Incendies : le profil d'une femme aux longs cheveux sombres, en rouge, au-dessus d'un autobus en feu dont la fumée noire s'élève.",
             "id": "116343282037791425",
             "meta": {
                 "focus": {
@@ -106,17 +109,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
