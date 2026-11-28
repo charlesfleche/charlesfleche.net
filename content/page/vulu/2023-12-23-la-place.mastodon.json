@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> La Place, de Annie Ernaux<br /><a href=\"https://fr.wikipedia.org/wiki/La_Place\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">fr.wikipedia.org/wiki/La_Place</span><span class=\"invisible\"></span></a></p>",
     "created_at": "2023-12-23T18:03:37.585Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:03:59.154Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "U5Ry7pIVIVWC-payt7WB0May%Lfkx[j[niof",
-            "description": "Couverture du livre La Place",
+            "description": "Cover of La Place, by Annie Ernaux, Gallimard: the classic white cover with a red and black frame and the nrf logo. / Couverture de La Place, d'Annie Ernaux, Gallimard : la couverture blanche classique, au cadre rouge et noir, avec le logo nrf.",
             "id": "111631045979800618",
             "meta": {
                 "focus": {
