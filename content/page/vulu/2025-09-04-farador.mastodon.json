@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Farador</p>",
     "created_at": "2025-09-04T04:52:41.097Z",
-    "edited_at": "2025-09-04T05:03:53.512Z",
+    "edited_at": "2026-11-28T20:07:38.484Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "115144232867991259",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "ULD9bUxuWAxt~Wt7Rjj[NyafIoRkEhjZE2ae",
-            "description": "",
+            "description": "Poster of Farador: four friends, a woman and three men, above their fantasy characters, a wizard, a dwarf and warriors, among giant dice under a stormy sky. / Affiche de Farador : quatre amis, une femme et trois hommes, au-dessus de leurs personnages de fantasy, un magicien, un nain et des guerriers, parmi des dés géants sous un ciel d'orage.",
             "id": "115144231951255064",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
