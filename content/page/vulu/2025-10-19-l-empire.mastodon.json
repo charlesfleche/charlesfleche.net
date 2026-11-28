@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> L&#39;Empire</p><p>What the...?</p>",
     "created_at": "2025-10-19T15:24:17.653Z",
-    "edited_at": "2025-10-19T15:25:21.924Z",
+    "edited_at": "2026-11-28T20:07:42.019Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "115401520424625895",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UnHf9YozS5jF0NkCRQV[$KjZnia{D%V@xtof",
-            "description": "",
+            "description": "Poster of L'Empire: a queen in white, a grinning man in a black helmet, a woman, a man with a lightsaber and others, above a field of cows and spaceships. / Affiche de L'Empire : une reine en blanc, un homme souriant au casque noir, une femme, un homme au sabre laser et d'autres, au-dessus d'un champ de vaches et de vaisseaux spatiaux.",
             "id": "115401523667291656",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
