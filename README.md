@@ -59,7 +59,7 @@ The VuLus are the films, series, books, comics, games and shows I finish. They a
 2. After you confirm, it adds `<stem>.yml` and the image, commits, pushes, and runs `uv run bin/publish.sh`.
 3. `publish.sh` uploads the blog, then posts each VuLu that is not posted yet, with `bin/vulu.py post`. That command commits and pushes `<stem>.mastodon.json`, which marks the VuLu as posted.
 
-To add a VuLu by hand, write its yml (see `bin/vulu.py`) and its image, commit, then run `uv run bin/publish.sh`. `uv run python bin/vulu.py queue` lists the VuLus that are not posted yet.
+To add a VuLu by hand, write its yml (see `bin/vulu.py`) and its image, commit, then run `uv run bin/publish.sh`. `uv run python bin/vulu.py queue` lists the VuLus that are not posted yet. To fix the alt text of a posted VuLu, edit its yml, commit, then run `bin/secrets.sh run uv run python bin/vulu.py alt`: it edits the Mastodon post.
 
 A VuLu is posted once only. Before it posts, `vulu.py post` pulls the commits of the other clones. Each post also carries an Idempotency-Key, `vulu-<stem>`: for one hour, Mastodon answers a repeated post with the first one. If a post does not finish, `<stem>.mastodon.pending` stays, and stops the next posts. Check Mastodon. If the VuLu is posted, write its json by hand. In both cases, delete the marker.
 

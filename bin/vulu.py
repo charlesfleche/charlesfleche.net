@@ -30,7 +30,14 @@ the VuLu is posted, and delete the marker. The same Idempotency-Key for a
 given VuLu also makes a retry within an hour, from any clone, return the
 first post. --dry-run only prints the statuses: no git, no network, no token.
 
-post reads the Mastodon access token from POSTER_MASTODON_API_TOKEN, which
+alt edits the Mastodon post of each posted VuLu whose alt in its yml is not
+the description of its image on Mastodon: the text of the post does not
+change, only the alt text of its image. Mastodon shows the post as edited,
+and notifies the accounts that boosted it. It then commits and pushes the
+updated json, with the same checks as post. --dry-run only prints the VuLus
+it would edit: no git, no network, no token.
+
+post and alt read the Mastodon access token from POSTER_MASTODON_API_TOKEN, which
 bin/secrets.sh run sets. The token never reaches its child processes.
 
 Usage, from the root of the repository:
@@ -39,6 +46,7 @@ Usage, from the root of the repository:
         --title "Soylent Green" --year 1973 --language en --alt "Poster of ... / Affiche de ..."
     uv run python bin/vulu.py queue
     bin/secrets.sh run uv run python bin/vulu.py post
+    bin/secrets.sh run uv run python bin/vulu.py alt
 """
 
 import argparse
@@ -349,6 +357,43 @@ def post_entry(entry: Entry, auth: str) -> dict:
     return posted
 
 
+def posted_alt(entry: Entry) -> str:
+    """The description of the image of the post of entry, as Mastodon has it."""
+    return json.loads(entry.posted_json.read_text(encoding="utf-8"))["media_attachments"][0]["description"] or ""
+
+
+def edit_alt(entry: Entry, auth: str) -> dict:
+    """Edits the post of entry to give its image the alt of entry, and writes its json."""
+    posted = json.loads(entry.posted_json.read_text(encoding="utf-8"))
+    if len(posted["media_attachments"]) != 1:
+        raise VuluError(f"the post of {entry.stem} has {len(posted['media_attachments'])} images, not 1")
+    media_id = posted["media_attachments"][0]["id"]
+    # The text as it was written, not the HTML Mastodon made of it
+    _, source = request("GET", f"/api/v1/statuses/{posted['id']}/source", auth)
+    _, edited = request(
+        "PUT",
+        f"/api/v1/statuses/{posted['id']}",
+        auth,
+        json.dumps(
+            {
+                "status": source["text"],
+                "spoiler_text": source["spoiler_text"],
+                "sensitive": posted["sensitive"],
+                "language": posted["language"],
+                "media_ids": [media_id],
+                "media_attributes": [{"id": media_id, "description": entry.alt}],
+            }
+        ).encode(),
+        {"Content-Type": "application/json"},
+    )
+    write_json(entry.posted_json, edited)
+    # Mastodon renders the same text again: a difference is a change of its
+    # renderer, or of the text
+    if edited["content"] != posted["content"]:
+        print(f"warning: the HTML of {entry.stem} changed, check its text: {edited['url']}", file=sys.stderr)
+    return edited
+
+
 def print_entry(entry: Entry) -> None:
     print(f"{entry.stem} ({entry.language}, {entry.image.name})")
     print("  " + entry.status.replace("\n", "\n  "))
@@ -423,6 +468,33 @@ def cmd_post(args: argparse.Namespace) -> None:
         git("push", "--quiet")
 
 
+def cmd_alt(args: argparse.Namespace) -> None:
+    def changed() -> list[Entry]:
+        return [entry for entry in load_entries() if entry.posted_json.exists() and entry.alt and entry.alt != posted_alt(entry)]
+
+    if args.dry_run:
+        for entry in changed():
+            print(f"{entry.stem}\n  was: {posted_alt(entry) or '(none)'}\n  now: {entry.alt}")
+        return
+    auth = token()
+    with repository_lock():
+        check_no_pending_post(load_entries())
+        check_committed()
+        pull_if_behind()
+        entries = changed()
+        if not entries:
+            print("no alt text to edit")
+            return
+        for entry in entries:
+            edited = edit_alt(entry, auth)
+            path = str(entry.posted_json)
+            git("add", "--", path)
+            git("commit", "--quiet", "--message", f"Edit the alt text of the VuLu {entry.stem} on Mastodon", "--", path)
+            print(f"{entry.stem}: {edited['url']}")
+        pull_if_behind()
+        git("push", "--quiet")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(prog="vulu", description=__doc__.splitlines()[0])
     subparsers = parser.add_subparsers(required=True)
@@ -448,6 +520,12 @@ def main() -> int:
         "-n", "--dry-run", action="store_true", help="only print the statuses: no git, no network, no token"
     )
     post.set_defaults(func=cmd_post)
+
+    alt = subparsers.add_parser("alt", help="edit the alt text of the posted VuLus whose yml alt changed")
+    alt.add_argument(
+        "-n", "--dry-run", action="store_true", help="only print the VuLus to edit: no git, no network, no token"
+    )
+    alt.set_defaults(func=cmd_alt)
 
     args = parser.parse_args()
     try:

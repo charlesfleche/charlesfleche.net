@@ -92,7 +92,7 @@ Poster of Jojo Rabbit: a boy in a Hitler Youth uniform, surrounded by the cast, 
 5. Commit the two files, `Add the VuLu <title>`, then pull with rebase and push.
 6. Publish: `uv run bin/publish.sh`. It builds and uploads the blog, then posts the VuLus that are not posted yet, through `bin/vulu.py post`. That command commits and pushes `<stem>.mastodon.json`, which marks the VuLu as posted. Give the user the URL of the post it prints, and https://charlesfleche.net/vulu/.
 
-To change a VuLu that is not posted yet, edit its yml, and run `uv run python bin/vulu.py post --dry-run` to see the statuses. A posted VuLu is not posted again, even when its yml changes: the page shows the new data, Mastodon keeps the old post.
+To change a VuLu that is not posted yet, edit its yml, and run `uv run python bin/vulu.py post --dry-run` to see the statuses. A posted VuLu is not posted again, even when its yml changes: the page shows the new data, Mastodon keeps the old post. Only its alt text can change there: after a change of `alt` in a yml, commit it, run `uv run python bin/vulu.py alt --dry-run`, show its output, and after a yes, `bin/secrets.sh run uv run python bin/vulu.py alt`. Mastodon marks each edited post as edited, and notifies the accounts that boosted it.
 
 ## Rules
 
