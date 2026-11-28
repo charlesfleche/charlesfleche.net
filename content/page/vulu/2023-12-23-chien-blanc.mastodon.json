@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/vu\" class=\"mention hashtag\" rel=\"tag\">#<span>vu</span></a> Chien Blanc<br /><a href=\"https://www.themoviedb.org/movie/913243-chien-blanc\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">themoviedb.org/movie/913243-ch</span><span class=\"invisible\">ien-blanc</span></a></p>",
     "created_at": "2023-12-23T17:26:47.034Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:03:48.030Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "UkN#lFkBwdSgs.j[n%oL{}j[WVn%WBWVS2S2",
-            "description": "Affiche du film Chien Blanc",
+            "description": "Poster of Chien Blanc: the title in dark red letters on a red background, crossed by the white outline of a dog. / Affiche de Chien Blanc : le titre en lettres rouge sombre sur fond rouge, traversé par le contour blanc d'un chien.",
             "id": "111630902253393778",
             "meta": {
                 "focus": {
