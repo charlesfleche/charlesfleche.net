@@ -55,7 +55,7 @@
         "show_featured": true,
         "show_media": true,
         "show_media_replies": true,
-        "statuses_count": 936,
+        "statuses_count": 937,
         "uri": "https://mamot.fr/users/charlesfleche",
         "url": "https://mamot.fr/@charlesfleche",
         "username": "charlesfleche"
@@ -88,7 +88,7 @@
     },
     "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Terre des hommes, Antoine de Saint-Exupéry<br /><a href=\"https://openlibrary.org/works/OL86701W/Terre_des_hommes?edition=key%3A/books/OL18355112M\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">openlibrary.org/works/OL86701W</span><span class=\"invisible\">/Terre_des_hommes?edition=key%3A/books/OL18355112M</span></a></p>",
     "created_at": "2023-12-23T17:54:49.614Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T22:04:10.539Z",
     "emojis": [],
     "favourited": false,
     "favourites_count": 0,
@@ -100,7 +100,7 @@
     "media_attachments": [
         {
             "blurhash": "U18$5?x_$sx_--WCkEWB-JbdkDayNLj?ockC",
-            "description": "Couverture du livre Terre des Hommes",
+            "description": "An old copy of Terre des Hommes, by Antoine de Saint-Exupéry: a plain blue cloth cover with the title in silver. / Un vieil exemplaire de Terre des Hommes, d'Antoine de Saint-Exupéry : une couverture en toile bleue unie, le titre en argent.",
             "id": "111630996983641453",
             "meta": {
                 "focus": {
