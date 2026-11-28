@@ -104,6 +104,15 @@ for article_data in all_articles_data["by_slug"].values():
     article_data["nav"].insert(
         0,
         {
+            "name": "VuLu",
+            "attrs": {
+                "href": all_articles_data["by_slug"]["vulu"]["path"]
+            },
+        },
+    )
+    article_data["nav"].insert(
+        0,
+        {
             "name": "Mnémographe",
             "attrs": {
                 "href": all_articles_data["by_slug"]["mnemographe"]["path"]

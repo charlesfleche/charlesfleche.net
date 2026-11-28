@@ -50,3 +50,17 @@ ssh pi journalctl -u mnemographe-post@instagram  # pi: the posts of a network
 - On ws, the ingest and the tag editor work in their own clone, `~/src/charlesfleche.net-mnemograph-ingest`.
 - On pi, the posts work in `~/src/charlesfleche.net`.
 - The si repository installs the rest: roles `ntfy`, `mnemographe_ingest` and `mnemographe`.
+
+## VuLu
+
+The VuLus are the films, series, books, comics, games and shows I finish. They are the files of `content/page/vulu`, shown at https://charlesfleche.net/vulu/ by year, then by type. Each one is also posted on Mastodon, with `#VuLu`. They never go to Instagram.
+
+1. Give a title to Claude Code, in this repository: "VuLu Soylent Green". The `vulu` skill finds the type, the year and the poster, writes the alt text, and shows the draft.
+2. After you confirm, it adds `<stem>.yml` and the image, commits, pushes, and runs `uv run bin/publish.sh`.
+3. `publish.sh` uploads the blog, then posts each VuLu that is not posted yet, with `bin/vulu.py post`. That command commits and pushes `<stem>.mastodon.json`, which marks the VuLu as posted.
+
+To add a VuLu by hand, write its yml (see `bin/vulu.py`) and its image, commit, then run `uv run bin/publish.sh`. `uv run python bin/vulu.py queue` lists the VuLus that are not posted yet.
+
+A VuLu is posted once only. Before it posts, `vulu.py post` pulls the commits of the other clones. Each post also carries an Idempotency-Key, `vulu-<stem>`: for one hour, Mastodon answers a repeated post with the first one. If a post does not finish, `<stem>.mastodon.pending` stays, and stops the next posts. Check Mastodon. If the VuLu is posted, write its json by hand. In both cases, delete the marker.
+
+The mnémographe ingest publishes with `publish.sh --no-vulu`: it never posts a VuLu. A publish to another destination, such as `publish.sh /tmp/site/`, does not post either.

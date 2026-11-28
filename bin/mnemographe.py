@@ -20,7 +20,7 @@ if one is not a square JPEG with an EXIF date, or would collide with another
 photo: it notifies the problems. Otherwise it renames the photos after their
 date, %Y%m%d-%H%M%S.<lowercase extension> (DateTimeOriginal, else CreateDate,
 else GPSDateTime), moves them into the gallery, commits, pushes, publishes the
-blog with bin/publish.sh, mirrors the gallery to DIR, and notifies.
+blog with bin/publish.sh --no-vulu, mirrors the gallery to DIR, and notifies.
 
 DIR, an existing directory outside the repository that mostly holds gallery
 files, becomes a copy of the gallery with rsync --delete.
@@ -971,7 +971,9 @@ def publish_blog(publish_destination: str | None) -> None:
         check=True,
         env=environment,
     )
-    publish = [str(_REPO_ROOT / "bin" / "publish.sh")]
+    # The VuLus are posted from the clone they are written in, by hand, not
+    # from the ingest clone
+    publish = [str(_REPO_ROOT / "bin" / "publish.sh"), "--no-vulu"]
     if publish_destination is not None:
         publish.append(publish_destination)
     run(publish, check=True, env=environment)

@@ -16,9 +16,15 @@ uv run python bin/mkbuild.py && uv run ninja -C build
 bin/serve.sh          # python -m http.server -d build/dist, http://localhost:8000
 
 # Publish: rebuild, prune build/dist of files the graph no longer produces,
-# then rsync --delete it to the production host over ssh, forcing IPv4
+# then rsync --delete it to the production host over ssh, forcing IPv4, then
+# post to Mastodon the VuLus not posted yet (bin/vulu.py post)
 uv run bin/publish.sh
-uv run bin/publish.sh /tmp/site/      # any other rsync destination, e.g. for tests
+uv run bin/publish.sh --no-vulu       # without posting the VuLus
+uv run bin/publish.sh /tmp/site/      # any other rsync destination, e.g. for tests: posts no VuLu
+
+# VuLus: list those not posted yet, or add one (see the vulu skill)
+uv run python bin/vulu.py queue
+uv run python bin/vulu.py add <YYYY-MM-DD>-<name> --image FILE --type Film --title ... --language en --alt ... [--dry-run]
 
 # Scaffold a new content file
 uv run python bin/newcontent.py "My Post Title"                       # content/article/<date>-<slug>/en.md
@@ -26,7 +32,7 @@ uv run python bin/newcontent.py "My Post" --category til --lang fr    # content/
 uv run python bin/newcontent.py "My Post" --draft                     # content/draft/<date>-<slug>/en.md
 ```
 
-`mkbuild.py` must be re-run (not just `ninja`) whenever content files are added/removed/renamed, or a Markdown file is edited, since it's what discovers `content/*/*/*.md`, converts the Markdown and regenerates the ninja graph. Running `ninja -C build` alone only re-executes existing build edges. Page edges list `render_html.py` and every theme template as implicit dependencies, and the combine edge lists `global.yml` and its script, so ninja alone picks up changes to those. `build.ninja` itself is a `generator` edge depending on `mkbuild.py`, the stylesheets and their directory, and the directory of every `[[gallery]]` marker (directories whose mtime changes when a file is added, removed or renamed): when one changes, ninja reruns `mkbuild.py` before building. ninja never deletes outputs of removed edges: `build/dist` can hold stale files, which `publish.sh` prunes (files not listed by `ninja -t targets all`, compared relative to `build/dist`; it aborts rather than prune more than half the site).
+`mkbuild.py` must be re-run (not just `ninja`) whenever content files are added/removed/renamed, or a Markdown file is edited, since it's what discovers `content/*/*/*.md`, converts the Markdown and regenerates the ninja graph. Running `ninja -C build` alone only re-executes existing build edges. Page edges list `render_html.py` and every theme template as implicit dependencies, and the combine edge lists `global.yml` and its script, so ninja alone picks up changes to those. `build.ninja` itself is a `generator` edge depending on `mkbuild.py`, `vulu.py`, the stylesheets and their directory, the directory of every `[[gallery]]` and `[[vulu]]` marker (directories whose mtime changes when a file is added, removed or renamed), and every VuLu yml: when one changes, ninja reruns `mkbuild.py` before building. ninja never deletes outputs of removed edges: `build/dist` can hold stale files, which `publish.sh` prunes (files not listed by `ninja -t targets all`, compared relative to `build/dist`; it aborts rather than prune more than half the site).
 
 Dependencies, `ninja` included, are in `requirements.txt` (installed in `.venv`): there is no system ninja, so run the build through `uv run` (or with `.venv/bin` on `$PATH`), whose commands call `python` and the venv's `ninja`. Only `magick` (ImageMagick) must be available on `$PATH` as a system binary.
 
@@ -69,10 +75,14 @@ Everything lands under `build/dist/`, which is the document root served by `bin/
 
 A line holding only `[[gallery]]` is replaced, before parsing, by a bullet list of every `*.jpg`/`*.jpeg` of the `.md` file's directory, sorted by name (dates), with empty alts. `[[gallery reverse]]` sorts them the other way, most recent first (as in `content/page/2022-01-01-mnemographe`): `MediaProcessor` then makes it a gallery, described by the XMP sidecars. A marker in a directory without images fails the build.
 
+### The `VuluProcessor` Markdown preprocessor
+
+A line holding only `[[vulu]]` (in `content/page/vulu/en.md`) is replaced by the VuLus of the `.md` file's directory, loaded by `bin/vulu.py`'s `load_entries`: a `#` heading per year, most recent first, then a `##` heading per type (in the order of `vulu.TYPES`, which names them), then a bullet list of their images, most recent first. A VuLu is `<YYYY-MM-DD>-<name>.yml` (`type`, `title`, `language`, optionally `year`, `author`, `comment`, `alt`) and its `.jpg`/`.jpeg`/`.png`; `<stem>.mastodon.json` marks it as posted. Any other file in the directory, an unknown key or a wrong type fails the build. The alt and caption (`Title, Author (year)`) go to `MediaProcessor` through `md.media_descriptions`, by image name, never through Markdown, which does not escape them.
+
 ### The `MediaProcessor` Markdown extension
 
 `bin/mkbuild.py` registers a custom `Treeprocessor` that runs after Markdown's image processor:
-- Any `<ul>` whose every item is a lone `<img>` (also wrapped in `<p>`, in loose lists) becomes a `<section class="gallery">` (i.e. write a Markdown bullet list of images to get a gallery, with smaller variants: see `_CONVERT_WIDTHS`).
+- Any `<ul>` whose every item is a lone `<img>` (also wrapped in `<p>`, in loose lists) becomes a `<section class="gallery">` (i.e. write a Markdown bullet list of images to get a gallery, with smaller variants: see `_CONVERT_WIDTHS`). A gallery image with a title (Markdown title, or `md.media_descriptions`) becomes a `<figure>`, its title a `<figcaption>`.
 - An `.svg` `<img>` is served as is, in an `<a href="original">`, with no raster variants: its `width`/`height` come from its `viewBox` (an SVG without one fails the build).
 - Every other `<img>` becomes an `<a href="original"><picture>` with AVIF/WebP/JPEG `<source>`s, each a `srcset` of widths with `sizes` (`_DISPLAY_SIZES`, to keep in sync with the layout of `03-main.css`), and every `<video>`-typed `src` becomes a native `<video controls preload="metadata">`. The inner `<img>` gets `width`/`height` (read with Pillow, scaled like ImageMagick does), `decoding="async"`, and `loading="lazy"` except for the page's first media (first three when in a gallery: its first row). Its `alt` is the Markdown alt, unless empty or the `alt text` placeholder: then the image's XMP sidecar `dc:description` (x-default first; a malformed sidecar fails the build), then the Markdown title. Without any, the wrapping `<a>` gets an `aria-label` ("Full size image <file>", in the page's language). Videos get the description as `aria-label`.
 - This is also where the ninja build edges for image/video conversion get collected (`self.srcs`), later written into that article's `article-build.ninja.j2`.
@@ -83,6 +93,10 @@ A line holding only `[[gallery]]` is replaced, before parsing, by a bullet list 
 - `templates/theme/static/` — copied verbatim to `build/dist/` (icons, `robots.txt`, etc.), stylesheets concatenated into one hashed file.
 - `templates/ninja/*.ninja.j2` — the ninja-file generators described above.
 - `templates/content/content.md.j2` — the skeleton `bin/newcontent.py` fills in for new posts.
+
+## VuLu
+
+`bin/vulu.py` owns the VuLu format (see `[[vulu]]` above) and posts them to Mastodon: `add` writes a VuLu without committing, `queue` lists the unposted ones (no git, no token), `post [--dry-run]` posts every unposted one, oldest first. `post` refuses uncommitted files of `content/page/vulu` and leftover `<stem>.mastodon.pending` markers, fetches and pulls (rebase) if behind, posts with an `Idempotency-Key` of `vulu-<stem>`, commits each json and pushes, under a `flock` on `vulu.lock` in the git directory. Its token is `POSTER_MASTODON_API_TOKEN`, through `bin/secrets.sh run`, kept out of git's environment. `publish.sh` runs it after the rsync when the queue is not empty, only for the production destination and without `--no-vulu`; `mnemographe.py`'s ingest and autotag publish with `--no-vulu`. The `vulu` skill (`.claude/skills/vulu/`) turns a title into a VuLu: `tmdb.py` (films, series), `find.py` (Open Library, Wikipedia) find the type, year and image.
 
 ## Secrets
 

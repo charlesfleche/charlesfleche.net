@@ -2,10 +2,23 @@
 
 set -euo pipefail
 
-# Usage: publish.sh [rsync destination], the production web root by default
+# Usage: publish.sh [--no-vulu] [rsync destination]
+#
+# Publishes to the production web root by default, then posts to Mastodon the
+# VuLus not posted yet (bin/vulu.py post), unless --no-vulu is given. Another
+# destination, as for tests, never posts.
+usage="Usage: $0 [--no-vulu] [rsync destination]"
+post_vulus=true
+if [ "${1-}" = --no-vulu ]; then
+    post_vulus=false
+    shift
+fi
 if [ $# -gt 1 ]; then
-    echo "Usage: $0 [rsync destination]" >&2
+    echo "$usage" >&2
     exit 1
+fi
+if [ $# -eq 1 ]; then
+    post_vulus=false
 fi
 destination=${1-pi:/srv/www/charlesfleche.net/}
 case "$destination" in
@@ -54,3 +67,15 @@ rsync \
     --delete \
     build/dist/ \
     "$destination"
+
+# The VuLus are posted once the page that shows them is online. Their posts
+# are committed and pushed: see bin/vulu.py. The secrets are decrypted only
+# when a VuLu waits
+if $post_vulus; then
+    queue=$(uv run python bin/vulu.py queue)
+    if [ -n "$queue" ]; then
+        echo "Posting the VuLus:"
+        echo "$queue"
+        bin/secrets.sh run uv run python bin/vulu.py post
+    fi
+fi

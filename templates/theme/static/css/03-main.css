@@ -147,6 +147,17 @@ img, video {
   margin: 0px;
 }
 
+/* A gallery image with a title: the image, and the title under it */
+.gallery figure {
+  margin: 0px;
+}
+
+.gallery figcaption {
+  margin-top: var(--half-gap);
+  font-size: .875rem;
+  color: var(--comment);
+}
+
 /* Embedded videos have fixed width and height attributes */
 iframe {
   display: block;

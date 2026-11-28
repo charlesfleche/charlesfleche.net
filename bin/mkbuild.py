@@ -15,6 +15,8 @@ from markdown.preprocessors import Preprocessor
 from markdown.treeprocessors import Treeprocessor
 from PIL import Image
 
+import vulu
+
 _REPO_DIR = pathlib.Path(__file__).parent.parent.absolute()
 _BIN_DIR = _REPO_DIR / "bin"
 _BUILD_DIR = _REPO_DIR / "build"
@@ -49,14 +51,20 @@ _RENDER_HTML_DEPS = [
 
 _SUBNINJA_PATHS = []
 _ARTICLES_DATA_PATHS = []
-# Directories listed by a gallery marker: build.ninja depends on them, their
-# modification time changes when an image is added, removed or renamed
-_GALLERY_DIRS = set()
+# Inputs of the markdown other than itself, read by this script: build.ninja
+# depends on them. The directories listed by a gallery or VuLu marker, whose
+# modification time changes when a file is added, removed or renamed, and the
+# data of the VuLus
+_REGENERATE_DEPS = set()
 
 # A line of its own, replaced by a gallery of every image of the markdown's
 # directory, in the order of their names or, reversed, most recent first
 _GALLERY_MARKERS = {"[[gallery]]": False, "[[gallery reverse]]": True}
 _GALLERY_SUFFIXES = (".jpg", ".jpeg")
+
+# A line of its own, replaced by the VuLus of the markdown's directory: a
+# section per year, most recent first, then a gallery per type
+_VULU_MARKER = "[[vulu]]"
 
 # Widths of the srcset of an image, in ascending order
 _CONVERT_WIDTHS = {"default": (480, 720, 960), "gallery": (160, 240, 320)}
@@ -251,6 +259,16 @@ class MediaProcessor(Treeprocessor):
 
         # The alt belongs to the img, not the link
         alt, title = self._description(el, src)
+        purpose = el.attrib.pop("__purpose", "default")
+
+        # In a gallery, the title is the caption of the image: shown, not a
+        # tooltip
+        if purpose == "gallery" and title:
+            el.tag = "figure"
+            ET.SubElement(el, "figcaption").text = title
+            # The link comes before the caption
+            el.insert(0, ET.Element("a"))
+            el, title = el[0], ""
 
         el.attrib["href"] = self._url(src)
         if not alt:
@@ -260,7 +278,6 @@ class MediaProcessor(Treeprocessor):
 
         self.srcs.append(["ln", safe_ninja(src), safe_ninja(src), {}])
 
-        purpose = el.attrib.pop("__purpose", "default")
         max_width = _CONVERT_WIDTHS[purpose][-1]
         width, height = _display_size(self.base_dir / src, max_width)
         # The largest variant is smaller than max_width if the image is. The
@@ -325,9 +342,12 @@ class MediaProcessor(Treeprocessor):
         img.set("decoding", "async")
 
     def _description(self, el, src):
-        """Alt and title of a media, popped from its element"""
+        """Alt and title of a media, popped from its element, or given by the
+        preprocessor that wrote it"""
         alt = el.attrib.pop("alt", "")
         title = el.attrib.pop("title", "")
+        if str(src) in self.md.media_descriptions:
+            alt, title = self.md.media_descriptions[str(src)]
         if not alt or alt == _PLACEHOLDER_ALT:
             alt = _xmp_description(self.base_dir / src) or title
         return alt, title
@@ -405,9 +425,46 @@ class GalleryProcessor(Preprocessor):
             )
             if not images:
                 raise RuntimeError(f"No image for {marker} in {gallery_dir}")
-            _GALLERY_DIRS.add(gallery_dir)
+            _REGENERATE_DEPS.add(gallery_dir)
             # Empty alts: described by their XMP sidecar
             result.extend(f"- ![]({name})" for name in images)
+        return result
+
+
+class VuluProcessor(Preprocessor):
+    """Replaces the VuLu marker by the VuLus of the markdown's directory"""
+
+    def __init__(self, md, md_path):
+        super().__init__(md)
+
+        self.md_path = md_path
+
+    def run(self, lines):
+        result = []
+        for line in lines:
+            if line.strip() != _VULU_MARKER:
+                result.append(line)
+                continue
+            vulu_dir = self.md_path.parent
+            entries = vulu.load_entries(vulu_dir)
+            if not entries:
+                raise RuntimeError(f"No VuLu for {_VULU_MARKER} in {vulu_dir}")
+            _REGENERATE_DEPS.update([vulu_dir, *(entry.yml for entry in entries)])
+            years = sorted({entry.date.year for entry in entries}, reverse=True)
+            for year in years:
+                result.extend(["", f"# {year}"])
+                for typ, section in vulu.TYPES.items():
+                    # Most recent first
+                    of_type = [e for e in reversed(entries) if e.date.year == year and e.type == typ]
+                    if not of_type:
+                        continue
+                    result.extend(["", f"## {section}", ""])
+                    for entry in of_type:
+                        # The alt and caption are not markdown: given to
+                        # MediaProcessor as they are, never parsed
+                        self.md.media_descriptions[entry.image.name] = (entry.alt or "", entry.caption)
+                        result.append(f"- ![]({entry.image.name})")
+            result.append("")
         return result
 
 
@@ -419,10 +476,17 @@ class MdExtension(Extension):
         self.baselevel = baselevel
 
     def extendMarkdown(self, md):
+        # Alt and title of the media a preprocessor writes, by src
+        md.media_descriptions = {}
         md.preprocessors.register(
             GalleryProcessor(md, self.md_path),
             "galleryprocessor",
             25,  # < 27 to run after meta, which removes the headers
+        )
+        md.preprocessors.register(
+            VuluProcessor(md, self.md_path),
+            "vuluprocessor",
+            24,
         )
         md.treeprocessors.register(
             HeadingProcessor(md, self.baselevel), "headingprocessor", 20
@@ -562,7 +626,7 @@ with main_build_ninja.open("w") as fp:
         # The directory too: its modification time changes when a stylesheet
         # is added, removed or renamed
         stylesheet_paths=[safe_ninja(path) for path in [_STYLESHEETS_DIR, *stylesheet_srcs]],
-        gallery_dirs=[safe_ninja(path) for path in sorted(_GALLERY_DIRS)],
+        regenerate_deps=[safe_ninja(path) for path in [_BIN_DIR / "vulu.py", *sorted(_REGENERATE_DEPS)]],
         subninja_paths=[safe_ninja(path) for path in _SUBNINJA_PATHS],
         article_data_paths=[safe_ninja(path) for path in _ARTICLES_DATA_PATHS],
         all_articles_data_path=safe_ninja(_BUILD_DIR / "all_articles_data.json"),
