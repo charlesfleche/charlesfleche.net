@@ -1,0 +1,158 @@
+{
+    "account": {
+        "acct": "charlesfleche",
+        "avatar": "https://static.mamot.fr/accounts/avatars/000/000/810/original/00ff00f7439592d5.png",
+        "avatar_description": "",
+        "avatar_static": "https://static.mamot.fr/accounts/avatars/000/000/810/original/00ff00f7439592d5.png",
+        "bot": false,
+        "created_at": "2017-04-06T00:00:00.000Z",
+        "discoverable": true,
+        "display_name": "Charles Flèche",
+        "emojis": [],
+        "feature_approval": {
+            "automatic": [
+                "public"
+            ],
+            "current_user": "automatic",
+            "manual": []
+        },
+        "fields": [
+            {
+                "name": "Blog",
+                "value": "<a href=\"https://charlesfleche.net\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">charlesfleche.net</span><span class=\"invisible\"></span></a>",
+                "verified_at": "2025-05-14T02:25:30.098+00:00"
+            },
+            {
+                "name": "LinkedIn",
+                "value": "<a href=\"https://linkedin.com/in/charlesfleche\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">linkedin.com/in/charlesfleche</span><span class=\"invisible\"></span></a>",
+                "verified_at": null
+            },
+            {
+                "name": "Cycle RTW",
+                "value": "<a href=\"http://cambrai-cambrai.net\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">http://</span><span class=\"\">cambrai-cambrai.net</span><span class=\"invisible\"></span></a>",
+                "verified_at": null
+            },
+            {
+                "name": "GPG",
+                "value": "46D15635B47C4C58C453C9CB130857F6C64DA3E1",
+                "verified_at": null
+            }
+        ],
+        "followers_count": 274,
+        "following_count": 810,
+        "group": false,
+        "header": "https://mamot.fr/headers/original/missing.png",
+        "header_description": "",
+        "header_static": "https://mamot.fr/headers/original/missing.png",
+        "hide_collections": true,
+        "id": "810",
+        "indexable": false,
+        "last_status_at": "2026-11-28",
+        "locked": false,
+        "noindex": false,
+        "note": "<p><a href=\"https://mamot.fr/tags/C\" class=\"mention hashtag\" rel=\"tag\">#<span>C</span></a>++ and <a href=\"https://mamot.fr/tags/Python\" class=\"mention hashtag\" rel=\"tag\">#<span>Python</span></a> software developer living in <a href=\"https://mamot.fr/tags/Montr%C3%A9al\" class=\"mention hashtag\" rel=\"tag\">#<span>Montréal</span></a>, <a href=\"https://mamot.fr/tags/Qu%C3%A9bec\" class=\"mention hashtag\" rel=\"tag\">#<span>Québec</span></a></p><p><a href=\"https://mamot.fr/tags/Geek\" class=\"mention hashtag\" rel=\"tag\">#<span>Geek</span></a> bénévole à <a href=\"https://epicerieledetour.org\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">epicerieledetour.org</span><span class=\"invisible\"></span></a>, une épicerie communautaire au <a href=\"https://batiment7.org\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">batiment7.org</span><span class=\"invisible\"></span></a> dans le quartier de <a href=\"https://mamot.fr/tags/PointeSaintCharles\" class=\"mention hashtag\" rel=\"tag\">#<span>PointeSaintCharles</span></a></p><p>Je tague mes joies quotidiennes avec <a href=\"https://mamot.fr/tags/ArtDeLaJoie\" class=\"mention hashtag\" rel=\"tag\">#<span>ArtDeLaJoie</span></a>, des souvenirs en noir et blanc avec <a href=\"https://mamot.fr/tags/Mn%C3%A9mographe\" class=\"mention hashtag\" rel=\"tag\">#<span>Mnémographe</span></a> et les livres lus et films vus avec <a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a></p>",
+        "roles": [],
+        "show_featured": true,
+        "show_media": true,
+        "show_media_replies": true,
+        "statuses_count": 936,
+        "uri": "https://mamot.fr/users/charlesfleche",
+        "url": "https://mamot.fr/@charlesfleche",
+        "username": "charlesfleche"
+    },
+    "application": {
+        "name": "Web",
+        "website": null
+    },
+    "bookmarked": false,
+    "card": {
+        "author_name": "",
+        "author_url": "",
+        "authors": [],
+        "blurhash": "UfF}K1}@I;OB}?-US#g3njWBSgkCNGbbozRk",
+        "description": "In a world in which Great Britain has become a fascist state, a masked vigilante known only as “V” conducts guerrilla warfare against the oppressive British government. When V rescues a young woman from the secret police, he finds in her an ally with whom he can continue his fight to free the people of Britain.",
+        "embed_url": "",
+        "height": 748,
+        "html": "",
+        "image": null,
+        "image_description": "",
+        "language": "en",
+        "missing_attribution": false,
+        "provider_name": "The Movie Database",
+        "provider_url": "",
+        "published_at": null,
+        "title": "V for Vendetta",
+        "type": "link",
+        "url": "https://www.themoviedb.org/movie/752-v-for-vendetta",
+        "width": 500
+    },
+    "content": "<p><a href=\"https://mamot.fr/tags/vu\" class=\"mention hashtag\" rel=\"tag\">#<span>vu</span></a> V for Vendetta<br /><a href=\"https://www.themoviedb.org/movie/752-v-for-vendetta\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">themoviedb.org/movie/752-v-for</span><span class=\"invisible\">-vendetta</span></a></p>",
+    "created_at": "2023-12-23T17:30:20.222Z",
+    "edited_at": null,
+    "emojis": [],
+    "favourited": false,
+    "favourites_count": 0,
+    "filtered": [],
+    "id": "111630917318824008",
+    "in_reply_to_account_id": null,
+    "in_reply_to_id": null,
+    "language": "en",
+    "media_attachments": [
+        {
+            "blurhash": "UfF;vR}@J7Se}?-US#g3njWBSgkCNGbbozRk",
+            "description": "Affiche du film V for Vendetta",
+            "id": "111630915282613848",
+            "meta": {
+                "focus": {
+                    "x": 0.87,
+                    "y": 1.0
+                },
+                "original": {
+                    "aspect": 0.6687565308254964,
+                    "height": 1914,
+                    "size": "1280x1914",
+                    "width": 1280
+                },
+                "small": {
+                    "aspect": 0.6695059625212947,
+                    "height": 587,
+                    "size": "393x587",
+                    "width": 393
+                }
+            },
+            "preview_remote_url": null,
+            "preview_url": "https://static.mamot.fr/media_attachments/files/111/630/915/282/613/848/small/64bd4c079dd08dba.png",
+            "remote_url": null,
+            "text_url": null,
+            "type": "image",
+            "url": "https://static.mamot.fr/media_attachments/files/111/630/915/282/613/848/original/64bd4c079dd08dba.png"
+        }
+    ],
+    "mentions": [],
+    "muted": false,
+    "pinned": false,
+    "poll": null,
+    "quote": null,
+    "quote_approval": {
+        "automatic": [],
+        "current_user": "automatic",
+        "manual": []
+    },
+    "quotes_count": 0,
+    "reblog": null,
+    "reblogged": false,
+    "reblogs_count": 0,
+    "replies_count": 0,
+    "sensitive": false,
+    "spoiler_text": "",
+    "tagged_collections": [],
+    "tags": [
+        {
+            "name": "vu",
+            "url": "https://mamot.fr/tags/vu"
+        }
+    ],
+    "uri": "https://mamot.fr/users/charlesfleche/statuses/111630917318824008",
+    "url": "https://mamot.fr/@charlesfleche/111630917318824008",
+    "visibility": "public"
+}

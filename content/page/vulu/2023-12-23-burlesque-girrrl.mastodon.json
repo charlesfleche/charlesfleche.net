@@ -1,0 +1,158 @@
+{
+    "account": {
+        "acct": "charlesfleche",
+        "avatar": "https://static.mamot.fr/accounts/avatars/000/000/810/original/00ff00f7439592d5.png",
+        "avatar_description": "",
+        "avatar_static": "https://static.mamot.fr/accounts/avatars/000/000/810/original/00ff00f7439592d5.png",
+        "bot": false,
+        "created_at": "2017-04-06T00:00:00.000Z",
+        "discoverable": true,
+        "display_name": "Charles Flèche",
+        "emojis": [],
+        "feature_approval": {
+            "automatic": [
+                "public"
+            ],
+            "current_user": "automatic",
+            "manual": []
+        },
+        "fields": [
+            {
+                "name": "Blog",
+                "value": "<a href=\"https://charlesfleche.net\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">charlesfleche.net</span><span class=\"invisible\"></span></a>",
+                "verified_at": "2025-05-14T02:25:30.098+00:00"
+            },
+            {
+                "name": "LinkedIn",
+                "value": "<a href=\"https://linkedin.com/in/charlesfleche\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">linkedin.com/in/charlesfleche</span><span class=\"invisible\"></span></a>",
+                "verified_at": null
+            },
+            {
+                "name": "Cycle RTW",
+                "value": "<a href=\"http://cambrai-cambrai.net\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">http://</span><span class=\"\">cambrai-cambrai.net</span><span class=\"invisible\"></span></a>",
+                "verified_at": null
+            },
+            {
+                "name": "GPG",
+                "value": "46D15635B47C4C58C453C9CB130857F6C64DA3E1",
+                "verified_at": null
+            }
+        ],
+        "followers_count": 274,
+        "following_count": 810,
+        "group": false,
+        "header": "https://mamot.fr/headers/original/missing.png",
+        "header_description": "",
+        "header_static": "https://mamot.fr/headers/original/missing.png",
+        "hide_collections": true,
+        "id": "810",
+        "indexable": false,
+        "last_status_at": "2026-11-28",
+        "locked": false,
+        "noindex": false,
+        "note": "<p><a href=\"https://mamot.fr/tags/C\" class=\"mention hashtag\" rel=\"tag\">#<span>C</span></a>++ and <a href=\"https://mamot.fr/tags/Python\" class=\"mention hashtag\" rel=\"tag\">#<span>Python</span></a> software developer living in <a href=\"https://mamot.fr/tags/Montr%C3%A9al\" class=\"mention hashtag\" rel=\"tag\">#<span>Montréal</span></a>, <a href=\"https://mamot.fr/tags/Qu%C3%A9bec\" class=\"mention hashtag\" rel=\"tag\">#<span>Québec</span></a></p><p><a href=\"https://mamot.fr/tags/Geek\" class=\"mention hashtag\" rel=\"tag\">#<span>Geek</span></a> bénévole à <a href=\"https://epicerieledetour.org\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">epicerieledetour.org</span><span class=\"invisible\"></span></a>, une épicerie communautaire au <a href=\"https://batiment7.org\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">batiment7.org</span><span class=\"invisible\"></span></a> dans le quartier de <a href=\"https://mamot.fr/tags/PointeSaintCharles\" class=\"mention hashtag\" rel=\"tag\">#<span>PointeSaintCharles</span></a></p><p>Je tague mes joies quotidiennes avec <a href=\"https://mamot.fr/tags/ArtDeLaJoie\" class=\"mention hashtag\" rel=\"tag\">#<span>ArtDeLaJoie</span></a>, des souvenirs en noir et blanc avec <a href=\"https://mamot.fr/tags/Mn%C3%A9mographe\" class=\"mention hashtag\" rel=\"tag\">#<span>Mnémographe</span></a> et les livres lus et films vus avec <a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a></p>",
+        "roles": [],
+        "show_featured": true,
+        "show_media": true,
+        "show_media_replies": true,
+        "statuses_count": 936,
+        "uri": "https://mamot.fr/users/charlesfleche",
+        "url": "https://mamot.fr/@charlesfleche",
+        "username": "charlesfleche"
+    },
+    "application": {
+        "name": "Web",
+        "website": null
+    },
+    "bookmarked": false,
+    "card": {
+        "author_name": "",
+        "author_url": "",
+        "authors": [],
+        "blurhash": "UKDbQRWCMexF0gj?baaz?Ej[S~Wo9uj@s:R+",
+        "description": "Critiques (16), citations (4), extraits de Burlesque girrrl de François Amoretti. Violette est très pulpeuse, elle joue dans un groupe de rock, fait le ...",
+        "embed_url": "",
+        "height": 256,
+        "html": "",
+        "image": null,
+        "image_description": "",
+        "language": "fr",
+        "missing_attribution": false,
+        "provider_name": "Babelio",
+        "provider_url": "",
+        "published_at": null,
+        "title": "Burlesque girrrl - François Amoretti - Babelio",
+        "type": "link",
+        "url": "https://www.babelio.com/livres/Amoretti-Burlesque-girrrl/386561",
+        "width": 184
+    },
+    "content": "<p><a href=\"https://mamot.fr/tags/lu\" class=\"mention hashtag\" rel=\"tag\">#<span>lu</span></a> Burlesque girrrl, de <br />François Amoretti<br /><a href=\"https://www.babelio.com/livres/Amoretti-Burlesque-girrrl/386561\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">babelio.com/livres/Amoretti-Bu</span><span class=\"invisible\">rlesque-girrrl/386561</span></a></p>",
+    "created_at": "2023-12-23T21:59:55.272Z",
+    "edited_at": null,
+    "emojis": [],
+    "favourited": false,
+    "favourites_count": 0,
+    "filtered": [],
+    "id": "111631977366934735",
+    "in_reply_to_account_id": null,
+    "in_reply_to_id": null,
+    "language": "fr",
+    "media_attachments": [
+        {
+            "blurhash": "UPExLlbHDjs,0hf6bIf8%Fj[gNbHEOj[jZR+",
+            "description": "Couverture de la BD Burlesque Girrrl",
+            "id": "111631973154216831",
+            "meta": {
+                "focus": {
+                    "x": -0.01,
+                    "y": 0.87
+                },
+                "original": {
+                    "aspect": 0.699375,
+                    "height": 1600,
+                    "size": "1119x1600",
+                    "width": 1119
+                },
+                "small": {
+                    "aspect": 0.699825479930192,
+                    "height": 573,
+                    "size": "401x573",
+                    "width": 401
+                }
+            },
+            "preview_remote_url": null,
+            "preview_url": "https://static.mamot.fr/media_attachments/files/111/631/973/154/216/831/small/f16be2ebb4727294.png",
+            "remote_url": null,
+            "text_url": null,
+            "type": "image",
+            "url": "https://static.mamot.fr/media_attachments/files/111/631/973/154/216/831/original/f16be2ebb4727294.png"
+        }
+    ],
+    "mentions": [],
+    "muted": false,
+    "pinned": false,
+    "poll": null,
+    "quote": null,
+    "quote_approval": {
+        "automatic": [],
+        "current_user": "automatic",
+        "manual": []
+    },
+    "quotes_count": 0,
+    "reblog": null,
+    "reblogged": false,
+    "reblogs_count": 0,
+    "replies_count": 0,
+    "sensitive": false,
+    "spoiler_text": "",
+    "tagged_collections": [],
+    "tags": [
+        {
+            "name": "lu",
+            "url": "https://mamot.fr/tags/lu"
+        }
+    ],
+    "uri": "https://mamot.fr/users/charlesfleche/statuses/111631977366934735",
+    "url": "https://mamot.fr/@charlesfleche/111631977366934735",
+    "visibility": "public"
+}
