@@ -120,6 +120,15 @@ def _display_size(image_path, max_width):
     return width, height
 
 
+def _svg_size(svg_path):
+    """Size of an SVG, from its viewBox: the build fails without one"""
+    view_box = ET.parse(svg_path).getroot().get("viewBox")
+    if not view_box:
+        raise ValueError(f"{svg_path} has no viewBox: its size is unknown")
+    _, _, width, height = (float(n) for n in view_box.replace(",", " ").split())
+    return round(width), round(height)
+
+
 def _article_data(md_path, meta):
     """Article data from its markdown path and meta headers"""
     data = {}
@@ -226,7 +235,11 @@ class MediaProcessor(Treeprocessor):
         img_els = list(root.iter("img"))
         for element in img_els:
             src = element.attrib.get("src", "")
-            if m := re.match(r"^(image|video)/.*$", mimetypes.guess_type(src)[0] or ""):
+            mimetype = mimetypes.guess_type(src)[0] or ""
+            if mimetype == "image/svg+xml":
+                self._to_svg(element)
+                self.media_count += 1
+            elif m := re.match(r"^(image|video)/.*$", mimetype):
                 typ = m.groups()[0]
                 self._GENERATOR_BY_MEDIA_TYPE[typ](self, element)
                 self.media_count += 1
@@ -284,6 +297,30 @@ class MediaProcessor(Treeprocessor):
         img.set("width", str(width))
         img.set("height", str(height))
         if self.media_count >= _EAGER_COUNT[purpose]:
+            img.set("loading", "lazy")
+        img.set("decoding", "async")
+
+    def _to_svg(self, el):
+        """An SVG is served as is, at any width: no raster variants"""
+        el.tag = "a"
+        src = pathlib.Path(el.attrib.pop("src"))
+        el.attrib.pop("__purpose", None)
+        alt, title = self._description(el, src)
+        el.attrib["href"] = self._url(src)
+        if not alt:
+            el.set("aria-label", f"{_FULL_SIZE_LABEL[self.lang]} {src.name}")
+
+        self.srcs.append(["ln", safe_ninja(src), safe_ninja(src), {}])
+
+        width, height = _svg_size(self.base_dir / src)
+        img = ET.SubElement(el, "img")
+        img.set("src", self._url(src))
+        img.set("alt", alt)
+        if title:
+            img.set("title", title)
+        img.set("width", str(width))
+        img.set("height", str(height))
+        if self.media_count >= _EAGER_COUNT["default"]:
             img.set("loading", "lazy")
         img.set("decoding", "async")
 
