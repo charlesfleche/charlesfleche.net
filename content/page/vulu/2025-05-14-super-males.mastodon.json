@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Serie\" class=\"mention hashtag\" rel=\"tag\">#<span>Serie</span></a> Super Mâles</p>",
     "created_at": "2025-05-15T03:15:12.448Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:33.078Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "114509670806171053",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UkF~z4M{bwW=.TRlRjj[cZs,V@j[j@a#oJay",
-            "description": null,
+            "description": "Poster of the series Super Mâles, titled Shafted: four bearded men of different ages, in scarves and sweaters, in profile under a blue sky. / Affiche de la série Super Mâles, sous le titre Shafted : quatre hommes barbus d'âges différents, en écharpe et en pull, de profil sous un ciel bleu.",
             "id": "114509670584719505",
             "meta": {
                 "original": {
@@ -102,15 +105,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
