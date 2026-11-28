@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Fedilab",
         "website": "https://fedilab.app"
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Arrival</p>",
     "created_at": "2025-11-30T03:12:20.672Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:42.724Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 1,
+    "filtered": [],
     "id": "115636459318273977",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UNDJP49Zs.%LbyRjoIfl0L%0RiNG-:aeWAof",
-            "description": null,
+            "description": "Poster of Arrival: a huge black oval spaceship hovers above a misty plain, with a helicopter in front of it. / Affiche de Premier contact (Arrival) : un immense vaisseau spatial noir et ovale flotte au-dessus d'une plaine brumeuse, un hélicoptère devant lui.",
             "id": "115636459291443847",
             "meta": {
                 "original": {
@@ -102,15 +105,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
