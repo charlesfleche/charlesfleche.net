@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Livre\" class=\"mention hashtag\" rel=\"tag\">#<span>Livre</span></a> Exercice de style, Raymond Queneau</p>",
     "created_at": "2025-09-04T05:02:52.417Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:37.827Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "115144272931418169",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "USPjJf~qI9?b_2RPIoWBMxRjafoz9ZV@ozof",
-            "description": "",
+            "description": "Cover of Exercices de style, by Raymond Queneau, Folio Plus: drawings of buses on a sheet of squared paper, and a black and white photo of the author. / Couverture d'Exercices de style, de Raymond Queneau, Folio Plus : des dessins d'autobus sur une feuille à carreaux, et une photo en noir et blanc de l'auteur.",
             "id": "115144270583837641",
             "meta": {
                 "focus": {
@@ -106,15 +109,18 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
