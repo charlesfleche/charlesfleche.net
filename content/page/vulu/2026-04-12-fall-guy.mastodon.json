@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/VuLu\" class=\"mention hashtag\" rel=\"tag\">#<span>VuLu</span></a> <a href=\"https://mamot.fr/tags/Film\" class=\"mention hashtag\" rel=\"tag\">#<span>Film</span></a> Fall Guy (2024)</p>",
     "created_at": "2026-04-12T13:31:59.184Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:52.182Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "116391983132392696",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UiHxpXIqkDnhpyr?NgX8ESa#WYozxcoznhnh",
-            "description": null,
+            "description": "Poster of The Fall Guy: Ryan Gosling, a stuntman in a dusty harness, and Emily Blunt with a megaphone, in front of explosions. / Affiche de The Fall Guy : Ryan Gosling, cascadeur au harnais poussiéreux, et Emily Blunt avec un mégaphone, devant des explosions.",
             "id": "116391982810046960",
             "meta": {
                 "original": {
@@ -102,17 +105,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
