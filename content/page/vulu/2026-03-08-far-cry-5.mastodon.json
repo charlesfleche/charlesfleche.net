@@ -13,7 +13,7 @@
             "automatic": [
                 "public"
             ],
-            "current_user": "denied",
+            "current_user": "automatic",
             "manual": []
         },
         "fields": [
@@ -64,12 +64,15 @@
         "name": "Web",
         "website": null
     },
+    "bookmarked": false,
     "card": null,
     "content": "<p><a href=\"https://mamot.fr/tags/Vulu\" class=\"mention hashtag\" rel=\"tag\">#<span>Vulu</span></a> <a href=\"https://mamot.fr/tags/Jou%C3%A9\" class=\"mention hashtag\" rel=\"tag\">#<span>Joué</span></a> Far Cry 5 (2018)</p>",
     "created_at": "2026-03-09T00:37:00.124Z",
-    "edited_at": null,
+    "edited_at": "2026-11-28T20:07:45.393Z",
     "emojis": [],
+    "favourited": false,
     "favourites_count": 0,
+    "filtered": [],
     "id": "116196417216450807",
     "in_reply_to_account_id": null,
     "in_reply_to_id": null,
@@ -77,7 +80,7 @@
     "media_attachments": [
         {
             "blurhash": "UDFO+7tQ9E-9?ZMyVsEN0Lxa_2t7t-xtacof",
-            "description": null,
+            "description": "Cover of the video game Far Cry 5: a cult leader in yellow glasses and his followers around a table with an American flag, as a Last Supper, in front of mountains. / Jaquette du jeu vidéo Far Cry 5 : un gourou aux lunettes jaunes et ses fidèles autour d'une table au drapeau américain, comme une Cène, devant des montagnes.",
             "id": "116196416395498625",
             "meta": {
                 "original": {
@@ -102,17 +105,20 @@
         }
     ],
     "mentions": [],
+    "muted": false,
+    "pinned": false,
     "poll": null,
     "quote": null,
     "quote_approval": {
         "automatic": [
             "public"
         ],
-        "current_user": "denied",
+        "current_user": "automatic",
         "manual": []
     },
     "quotes_count": 0,
     "reblog": null,
+    "reblogged": false,
     "reblogs_count": 0,
     "replies_count": 0,
     "sensitive": false,
