@@ -56,6 +56,9 @@ shift
 case "$command" in
 edit)
     [[ $# -eq 0 ]] || die "edit takes no argument"
+    # Without a terminal, the editor quits at once and nothing changes, as
+    # with the ! commands of Claude Code, whose GIT_EDITOR is true
+    [[ -t 0 && -t 1 ]] || die "edit needs a terminal: run it in your own"
     # In memory, readable by the user only, removed on exit
     umask 077
     tmp="$(mktemp -d /dev/shm/charlesfleche-secrets.XXXXXX)"
