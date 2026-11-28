@@ -8,6 +8,13 @@
 
   {{ content_path | read_text }}
 
+  <h2>Events in Montréal</h2>
+  <p>
+    I keep a list of the events in Montréal about the subjects I follow: open source, electronics and repair, VFX and 3D, photography, and rallies.
+    Follow it with the <a href="https://events.charlesfleche.net/events.atom">feed</a>, or add the <a href="https://events.charlesfleche.net/events.cal">calendar</a> to your calendar app.
+    The <a href="https://events.charlesfleche.net">events page</a> lists them all.
+  </p>
+
   {% for cat_key, cat_name in [("article", "Articles"), ("til", "#TIL")] %}
   <h2>{{ cat_name }}</h2>
 
