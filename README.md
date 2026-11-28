@@ -53,7 +53,7 @@ ssh pi journalctl -u mnemographe-post@instagram  # pi: the posts of a network
 
 ## VuLu
 
-The VuLus are the films, series, books, comics, games and shows I finish. They are the files of `content/page/vulu`, shown at https://charlesfleche.net/vulu/ by year, then by type. Each one is also posted on Mastodon, with `#VuLu`. They never go to Instagram.
+The VuLus are the films, series, books, comics, games and shows I finish. They are the files of `content/page/2026-11-28-vulu`, shown at https://charlesfleche.net/vulu/ by year, then by type. Each one is also posted on Mastodon, with `#VuLu`. They never go to Instagram.
 
 1. Give a title to Claude Code, in this repository: "VuLu Soylent Green". The `vulu` skill finds the type, the year and the poster, writes the alt text, and shows the draft.
 2. After you confirm, it adds `<stem>.yml` and the image, commits, pushes, and runs `uv run bin/publish.sh`.

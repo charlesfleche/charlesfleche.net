@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """vulu.py — the #VuLu log: the works the author saw, read or played.
 
-Each VuLu is two files of the VuLu page, content/page/vulu, with the same
+Each VuLu is two files of the VuLu page, content/page/2026-11-28-vulu, with the same
 stem, <YYYY-MM-DD>-<name>: the date the author finished the work, then a name
 of lowercase letters, digits and dashes.
 
@@ -70,7 +70,7 @@ import uuid
 import yaml
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
-VULU_DIR = REPO_ROOT / "content" / "page" / "vulu"
+VULU_DIR = REPO_ROOT / "content" / "page" / "2026-11-28-vulu"
 
 # The hashtag of each type, posted as is, and its section name on the page,
 # in the order of the page. Hashtags have no accent: Mastodon makes #Serie

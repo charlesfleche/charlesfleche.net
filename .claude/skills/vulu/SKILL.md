@@ -5,7 +5,7 @@ description: Add a #VuLu to the VuLu page of the user's blog, https://charlesfle
 
 # Add a #VuLu
 
-#VuLu ("Vu, Lu": seen, read) is the user's log of the works they finish. The blog is its source of truth: each VuLu is a file of the VuLu page, `content/page/vulu`, which shows them by year, then by type. When the user publishes the blog, `bin/publish.sh` posts to Mastodon, https://mamot.fr/@charlesfleche, each VuLu that is not posted yet. Mastodon only: never Instagram.
+#VuLu ("Vu, Lu": seen, read) is the user's log of the works they finish. The blog is its source of truth: each VuLu is a file of the VuLu page, `content/page/2026-11-28-vulu`, which shows them by year, then by type. When the user publishes the blog, `bin/publish.sh` posts to Mastodon, https://mamot.fr/@charlesfleche, each VuLu that is not posted yet. Mastodon only: never Instagram.
 
 A post is public as soon as it is sent, and stays in the feeds of its followers even if deleted. Always show the draft and ask before you publish.
 
@@ -88,7 +88,7 @@ Poster of Jojo Rabbit: a boy in a Hitler Youth uniform, surrounded by the cast, 
        --type Film --title "Soylent Green" --year 1973 --language en --alt "<alt text>"
    ```
    Add `--author "<name>"` for a book or a comic, and `--comment "<text>"` for a comment. For a blank line in a comment, use `$'...\n\n...'`.
-4. Ask the user to confirm. After a yes, run the same command without `--dry-run`. It writes `content/page/vulu/<stem>.yml` and copies the image to `content/page/vulu/<stem>.jpg`.
+4. Ask the user to confirm. After a yes, run the same command without `--dry-run`. It writes `content/page/2026-11-28-vulu/<stem>.yml` and copies the image to `content/page/2026-11-28-vulu/<stem>.jpg`.
 5. Commit the two files, `Add the VuLu <title>`, then pull with rebase and push.
 6. Publish: `uv run bin/publish.sh`. It builds and uploads the blog, then posts the VuLus that are not posted yet, through `bin/vulu.py post`. That command commits and pushes `<stem>.mastodon.json`, which marks the VuLu as posted. Give the user the URL of the post it prints, and https://charlesfleche.net/vulu/.
 
@@ -97,5 +97,5 @@ To change a VuLu that is not posted yet, edit its yml, and run `uv run python bi
 ## Rules
 
 - Run the scripts that need a secret only through `bin/secrets.sh run`. Never decrypt `secrets.env.age` yourself, and never print the environment of such a command.
-- `bin/vulu.py post` refuses any uncommitted file of `content/page/vulu`, and a `<stem>.mastodon.pending` marker. A marker means a post did not finish: check the user's Mastodon account for the VuLu. If it is posted, write its json by hand. In both cases, delete the marker. Do not delete it without checking.
+- `bin/vulu.py post` refuses any uncommitted file of `content/page/2026-11-28-vulu`, and a `<stem>.mastodon.pending` marker. A marker means a post did not finish: check the user's Mastodon account for the VuLu. If it is posted, write its json by hand. In both cases, delete the marker. Do not delete it without checking.
 - Several VuLus at once: add them all, commit, then publish once.
