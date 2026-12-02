@@ -691,7 +691,7 @@ def post(config: Config, network: str, dry_run: bool) -> None:
     git("push")
     url = destination.post_url(payload)
     print(f"  posted: {url}")
-    notify(f"{image.name} posted to {network}", url, "mnemographe,outbox_tray", click=url, image=small_copy(image))
+    notify(f"{image.name} posted to {network}", url, "mnemographe,outbox_tray", click=url, image=small_copy_url(image))
 
 
 def cmd_post(args: argparse.Namespace, config: Config) -> None:
@@ -714,12 +714,13 @@ class InboxError(MnemographeError):
     """INBOX holds files that ingest refuses: nothing was moved."""
 
 
-def notify(title: str, message: str, tags: str, click: str = "", image: pathlib.Path | None = None) -> None:
-    """Notifies through ntfy-publish: a tap opens click, if any; image is attached, and shown in the notification."""
+def notify(title: str, message: str, tags: str, click: str = "", image: str = "") -> None:
+    """Notifies through ntfy-publish: a tap opens click, if any; the image at the URL image is shown in the notification."""
     # --option=value: a value starting with a dash is not read as an option
     options = [f"--click={click}"] if click else []
+    # By URL: ntfy.sh refuses uploads over its attachment limit, about 2 MB
     if image:
-        options.append(f"--file={image}")
+        options.append(f"--attach={image}")
     run(["ntfy-publish", f"--tags={tags}", f"--title={title}", f"--message={message}", *options], check=True)
 
 
@@ -1183,6 +1184,13 @@ def small_copy(image: pathlib.Path) -> pathlib.Path:
     """The site build's 320 px copy of image, else image itself."""
     copy = _REPO_ROOT / "build" / "dist" / image.parent.name.split("-", 3)[-1] / f"{image.stem}.320x.jpeg"
     return copy if copy.is_file() else image
+
+
+def small_copy_url(image: pathlib.Path) -> str:
+    """The URL of the 320 px copy of image on the published blog, as the pi never builds the site."""
+    with open(_REPO_ROOT / "global.yml") as fd:
+        netloc = yaml.safe_load(fd)["netloc"]
+    return f"{netloc}/{image.parent.name.split('-', 3)[-1]}/{image.stem}.320x.jpeg"
 
 
 def saturation(image: pathlib.Path) -> float:
