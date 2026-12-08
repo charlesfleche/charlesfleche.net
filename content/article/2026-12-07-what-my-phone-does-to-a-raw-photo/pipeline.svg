@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" width="640" height="540" font-family="monospace" font-size="14" fill="#F8F8F2">
+  <rect width="640" height="540" fill="#282A36"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8A97C0"/>
+    </marker>
+  </defs>
+  <g stroke="#8A97C0" stroke-width="1.5" marker-end="url(#arrow)">
+    <line x1="190" y1="58" x2="190" y2="74"/>
+    <line x1="190" y1="110" x2="190" y2="126"/>
+    <line x1="190" y1="162" x2="190" y2="178"/>
+    <line x1="190" y1="214" x2="190" y2="230"/>
+    <line x1="190" y1="266" x2="190" y2="282"/>
+    <line x1="190" y1="318" x2="190" y2="334"/>
+    <line x1="190" y1="370" x2="190" y2="386"/>
+    <line x1="190" y1="422" x2="190" y2="438"/>
+    <line x1="190" y1="474" x2="190" y2="490"/>
+    <path d="M360,40 H410" fill="none"/>
+  </g>
+  <g fill="#44475A" stroke="#BD93F9" stroke-width="1.5">
+    <rect x="20" y="22" width="340" height="36" rx="4"/>
+    <rect x="20" y="74" width="340" height="36" rx="4"/>
+    <rect x="20" y="126" width="340" height="36" rx="4"/>
+    <rect x="20" y="178" width="340" height="36" rx="4"/>
+    <rect x="20" y="230" width="340" height="36" rx="4"/>
+    <rect x="20" y="282" width="340" height="36" rx="4"/>
+    <rect x="20" y="334" width="340" height="36" rx="4"/>
+    <rect x="20" y="386" width="340" height="36" rx="4"/>
+    <rect x="20" y="438" width="340" height="36" rx="4"/>
+  </g>
+  <rect x="20" y="490" width="340" height="36" rx="4" fill="#44475A" stroke="#FFB86C" stroke-width="2"/>
+  <rect x="410" y="22" width="220" height="36" rx="4" fill="#44475A" stroke="#FFB86C" stroke-width="2"/>
+  <g text-anchor="middle">
+    <text x="190" y="45">5 frames, 10 bits, dark on purpose</text>
+    <text x="190" y="97">merge the 5 frames</text>
+    <text x="190" y="149">lens shading: corners ×2.7</text>
+    <text x="190" y="201">white balance: 5864 K</text>
+    <text x="190" y="253">color matrix to Display P3</text>
+    <text x="190" y="305">exposure: ADRC gain ×2.09</text>
+    <text x="190" y="357">S-curve and more saturation</text>
+    <text x="190" y="409">local tone mapping</text>
+    <text x="190" y="461">sharpening: detail ×2</text>
+    <text x="190" y="513" fill="#FFB86C">JPEG: 8 bits, 4:2:0</text>
+    <text x="520" y="45" fill="#FFB86C">DNG: one raw frame</text>
+  </g>
+  <text x="400" y="180" fill="#8A97C0">what the DNG</text>
+  <text x="400" y="198" fill="#8A97C0">describes in</text>
+  <text x="400" y="216" fill="#8A97C0">its metadata</text>
+  <path d="M370,130 H385 V258 H370" fill="none" stroke="#8A97C0" stroke-width="1.5"/>
+  <text x="400" y="392" fill="#8A97C0">the phone's</text>
+  <text x="400" y="410" fill="#8A97C0">own taste, not</text>
+  <text x="400" y="428" fill="#8A97C0">in the DNG</text>
+  <text x="400" y="88" fill="#8A97C0">the burst: not</text>
+  <text x="400" y="106" fill="#8A97C0">in the DNG</text>
+  <path d="M370,74 H385 V110 H370" fill="none" stroke="#8A97C0" stroke-width="1.5"/>
+  <path d="M370,286 H385 V470 H370" fill="none" stroke="#8A97C0" stroke-width="1.5"/>
+</svg>
