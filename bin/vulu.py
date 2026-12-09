@@ -83,6 +83,7 @@ TYPES = {
     "Joué": "Jeux",
     "Théâtre": "Théâtre",
     "Vu": "Spectacles",
+    "Podcast": "Podcasts",
 }
 LANGUAGES = ("en", "fr")
 IMAGE_SUFFIXES = (".jpg", ".jpeg", ".png")

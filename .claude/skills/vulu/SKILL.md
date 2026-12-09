@@ -37,6 +37,7 @@ python3 .claude/skills/vulu/find.py wiki en "Soylent Green"
 | `Joué` | a video game |
 | `Théâtre` | a play |
 | `Vu` | a live show, such as a concert, a comedy show or an exhibition |
+| `Podcast` | a podcast |
 
 Choose by yourself when one result is clearly the work: the exact title, and the most popular or the most recent among works of the same title. A recent title the user names is usually the recent work. Ask the user only when two different works match equally, for example a film and the book it adapts. Then give the candidates in one question, with their year.
 
@@ -66,6 +67,7 @@ Every VuLu has one image: the poster, the cover or a photo.
 - Film or series: the TMDB poster. `tmdb.py search` gives the default poster of each result, `tmdb.py posters movie|tv ID` the others, most voted first. Use the default poster, unless the user asks for another one or its language is not the one of the title: a French title takes a `fr` poster.
 - Book or comic: the Open Library cover of `find.py books`. If it has none or it is too small (under 400 pixels wide), the Wikipedia image.
 - Game, play or other: the image of `find.py wiki`. When it is `no image`, as for most game covers, get the image of the infobox: `python3 .claude/skills/vulu/find.py image en "Far Cry 5"`.
+- Podcast: the `og:image` of the podcast's page, which is also its source.
 - Live show, or nothing found: ask the user for a photo, a file or a URL.
 
 Download the image into a new directory of the scratchpad: `curl -sfL <URL> -o <scratchpad>/vulu/<stem>.jpg` (`.png` for a PNG). Only `.jpg`, `.jpeg` and `.png` are accepted.
